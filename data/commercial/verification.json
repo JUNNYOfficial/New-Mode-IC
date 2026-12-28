@@ -1,0 +1,190 @@
+{
+  "dependencies": {
+    "cocotb": "2.0.1",
+    "cocotb-test": "0.2.6",
+    "cocotbext-axi": "0.1.28",
+    "cocotbext-uart": "0.1.4",
+    "jinja2": "3.1.6",
+    "pytest": "8.3.5"
+  },
+  "local_bench_sha256": "0b88bebf1a6b42a518be471417f0ea08fb9b66b63ad62f4abef4115611cb72d0",
+  "manifest_sha256": "b4d7115fb83df955a9dd6d1c9bbd12024a056ebfa40e509196ae1dc8d685a008",
+  "modules": {
+    "spi-slave/SPI_Slave": {
+      "compile": "passed",
+      "method": "local_directed_systemverilog",
+      "simulation": "passed",
+      "test_path": "validation/spi_slave_mode0.sv"
+    },
+    "verilog-axis/axis_adapter": {
+      "cocotb_api_adapter": {
+        "integer_depth": false,
+        "simulation_flag": true
+      },
+      "cocotb_cases": 9,
+      "cocotb_skipped": 0,
+      "compile": "passed",
+      "method": "upstream_cocotb",
+      "profile": "test_axis_register[16-16]",
+      "pytest_profiles_available": 9,
+      "simulation": "passed",
+      "test_path": "tb/axis_adapter/test_axis_adapter.py"
+    },
+    "verilog-axis/axis_arb_mux": {
+      "cocotb_api_adapter": {
+        "integer_depth": false,
+        "simulation_flag": true
+      },
+      "cocotb_cases": 25,
+      "cocotb_skipped": 0,
+      "compile": "passed",
+      "method": "upstream_cocotb",
+      "profile": "test_axis_arb_mux[4-8-0]",
+      "pytest_profiles_available": 12,
+      "simulation": "passed",
+      "test_path": "tb/axis_arb_mux/test_axis_arb_mux.py"
+    },
+    "verilog-axis/axis_async_fifo": {
+      "cocotb_api_adapter": {
+        "integer_depth": true,
+        "simulation_flag": true
+      },
+      "cocotb_cases": 20,
+      "cocotb_skipped": 0,
+      "compile": "passed",
+      "method": "upstream_cocotb",
+      "profile": "test_axis_async_fifo[32-0-0-0-0-0-0-0-10-10]",
+      "pytest_profiles_available": 432,
+      "simulation": "passed",
+      "test_path": "tb/axis_async_fifo/test_axis_async_fifo.py"
+    },
+    "verilog-axis/axis_broadcast": {
+      "cocotb_api_adapter": {
+        "integer_depth": false,
+        "simulation_flag": true
+      },
+      "cocotb_cases": 4,
+      "cocotb_skipped": 0,
+      "compile": "passed",
+      "method": "upstream_cocotb",
+      "profile": "test_axis_broadcast[2-16]",
+      "pytest_profiles_available": 9,
+      "simulation": "passed",
+      "test_path": "tb/axis_broadcast/test_axis_broadcast.py"
+    },
+    "verilog-axis/axis_fifo": {
+      "cocotb_api_adapter": {
+        "integer_depth": true,
+        "simulation_flag": true
+      },
+      "cocotb_cases": 14,
+      "cocotb_skipped": 0,
+      "compile": "passed",
+      "method": "upstream_cocotb",
+      "profile": "test_axis_fifo[32-0-0-0-0-0-0-0]",
+      "pytest_profiles_available": 144,
+      "simulation": "passed",
+      "test_path": "tb/axis_fifo/test_axis_fifo.py"
+    },
+    "verilog-axis/axis_mux": {
+      "cocotb_api_adapter": {
+        "integer_depth": false,
+        "simulation_flag": true
+      },
+      "cocotb_cases": 20,
+      "cocotb_skipped": 0,
+      "compile": "passed",
+      "method": "upstream_cocotb",
+      "profile": "test_axis_mux[4-8]",
+      "pytest_profiles_available": 6,
+      "simulation": "passed",
+      "test_path": "tb/axis_mux/test_axis_mux.py"
+    },
+    "verilog-axis/axis_pipeline_register": {
+      "cocotb_api_adapter": {
+        "integer_depth": false,
+        "simulation_flag": true
+      },
+      "cocotb_cases": 9,
+      "cocotb_skipped": 0,
+      "compile": "passed",
+      "method": "upstream_cocotb",
+      "profile": "test_axis_pipeline_register[1-16-1]",
+      "pytest_profiles_available": 27,
+      "simulation": "passed",
+      "test_path": "tb/axis_pipeline_register/test_axis_pipeline_register.py"
+    },
+    "verilog-axis/axis_rate_limit": {
+      "cocotb_api_adapter": {
+        "integer_depth": false,
+        "simulation_flag": true
+      },
+      "cocotb_cases": 17,
+      "cocotb_skipped": 0,
+      "compile": "passed",
+      "method": "upstream_cocotb",
+      "profile": "test_axis_rate_limit[32]",
+      "pytest_profiles_available": 4,
+      "simulation": "passed",
+      "test_path": "tb/axis_rate_limit/test_axis_rate_limit.py"
+    },
+    "verilog-axis/axis_register": {
+      "cocotb_api_adapter": {
+        "integer_depth": false,
+        "simulation_flag": true
+      },
+      "cocotb_cases": 9,
+      "cocotb_skipped": 0,
+      "compile": "passed",
+      "method": "upstream_cocotb",
+      "profile": "test_axis_register[16-1]",
+      "pytest_profiles_available": 9,
+      "simulation": "passed",
+      "test_path": "tb/axis_register/test_axis_register.py"
+    },
+    "verilog-axis/axis_srl_fifo": {
+      "cocotb_api_adapter": {
+        "integer_depth": false,
+        "simulation_flag": true
+      },
+      "cocotb_cases": 12,
+      "cocotb_skipped": 0,
+      "compile": "passed",
+      "method": "upstream_cocotb",
+      "profile": "test_axis_srl_fifo[32]",
+      "pytest_profiles_available": 4,
+      "simulation": "passed",
+      "test_path": "tb/axis_srl_fifo/test_axis_srl_fifo.py"
+    },
+    "verilog-uart/uart_rx": {
+      "cocotb_api_adapter": {
+        "integer_depth": false,
+        "simulation_flag": true
+      },
+      "cocotb_cases": 2,
+      "cocotb_skipped": 0,
+      "compile": "passed",
+      "method": "upstream_cocotb",
+      "profile": "test_uart_rx",
+      "pytest_profiles_available": 1,
+      "simulation": "passed",
+      "test_path": "tb/uart_rx/test_uart_rx.py"
+    },
+    "verilog-uart/uart_tx": {
+      "cocotb_api_adapter": {
+        "integer_depth": false,
+        "simulation_flag": true
+      },
+      "cocotb_cases": 2,
+      "cocotb_skipped": 0,
+      "compile": "passed",
+      "method": "upstream_cocotb",
+      "profile": "test_uart_tx",
+      "pytest_profiles_available": 1,
+      "simulation": "passed",
+      "test_path": "tb/uart_tx/test_uart_tx.py"
+    }
+  },
+  "random_seed": 314159,
+  "simulator": "Icarus Verilog version 13.0 (stable) (v13_0)"
+}

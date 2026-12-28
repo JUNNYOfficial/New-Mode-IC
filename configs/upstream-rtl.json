@@ -1,0 +1,153 @@
+{
+  "spi-slave": {
+    "files": {
+      "LICENSE": "48bb6b06b9973cb687ebee134c2490fed477305aa656e73ed53a7f1bab8212d1",
+      "Verilog/source/SPI_Slave.v": "e628e5a98d89cf6f217e1727c2ac71b991dfe21ee6ba7648a69fbca168d4b446"
+    },
+    "license": "MIT",
+    "modules": {
+      "SPI_Slave": {
+        "rtl": "Verilog/source/SPI_Slave.v",
+        "specification": "Receive MOSI and drive MISO for an SPI slave with four selectable SPI modes and active-low chip select."
+      }
+    },
+    "notice": "LICENSE",
+    "repository": "https://github.com/nandland/spi-slave",
+    "revision": "e12af3489df78d30dd745b00d163a3848bdcea69",
+    "split": "test"
+  },
+  "verilog-axis": {
+    "files": {
+      "COPYING": "8ea57f95365e9b16a5b516f422b71269183a1ae53bab5878ae6d69039e58fe77",
+      "rtl/arbiter.v": "d54d337db4812f927b2e9b5788dfa39f9bd578ad01b7846c5fa7f2610b0923fa",
+      "rtl/axis_adapter.v": "42e8a1289d4aa2dfd90785c983d3f5790c9c4a2cb957cfd42ea1d39435032c67",
+      "rtl/axis_arb_mux.f": "78cdf9d10106efb0d802874b39d10b9692d0d24c71619a073716c60382662416",
+      "rtl/axis_arb_mux.v": "bee8d11f32f7fb1c5afdd6cdad872cd7de9dc94bcb4787f9aa119f2ebbc489a6",
+      "rtl/axis_arb_mux_wrap.py": "12b600549fed497fa291ad28ab9229e86f15c2c427d5198891725301505886ec",
+      "rtl/axis_async_fifo.v": "fe5ff09a96a5f6fd13606529e0265f3e44aca308dcd83121f963f1dc7d53fb40",
+      "rtl/axis_broadcast.v": "a644b7542adf7552cb4713ab22856e1b76c58780da970d122351e45bc0bc51bf",
+      "rtl/axis_broadcast_wrap.py": "fef6291e1adf52e6ea27879823781722ef486faa83bb27d103a6cdf004734539",
+      "rtl/axis_fifo.v": "aefddc67fc3552d919280424606fc6b048e61d7df9ee7ee0f8801c082c1cfc39",
+      "rtl/axis_mux.v": "599c47b8889b6f22a325b3bb27a38b13b64a7ba08b0f4aefea1e2f550389e68a",
+      "rtl/axis_mux_wrap.py": "9238cdc754f7076f2e26a3bbecd8d0ca50667f7a76db7633716c68ee4d786f00",
+      "rtl/axis_pipeline_register.f": "4d0591df860803a194ed90e6c223b8da6f2b274d9c0898b5671998164c096f8c",
+      "rtl/axis_pipeline_register.v": "89bcac460e3822dbbed3f2dbd4d9902faac1262d9dcad867b39c97a6f4402fcc",
+      "rtl/axis_rate_limit.v": "bdfb4e29768c5224c543098765b8d648f3fe774eb42643c289d85b446414d155",
+      "rtl/axis_register.v": "599fde2d6c2d806643bbffb7c444297e69a71871f962d4b741ec1914342e0d39",
+      "rtl/axis_srl_fifo.v": "b657b6592e9a31a5f88289cfd34b1504b2114443a1c4df0ba89d10b4235a3104",
+      "rtl/priority_encoder.v": "df28220d95b47df349a72803a9751aad331eb8e1435416e8686d00572a974dd5",
+      "tb/axis_adapter/test_axis_adapter.py": "bd61a765f536279af942825cacdcfacd808db9a5f5b4743a31886dda8295795d",
+      "tb/axis_arb_mux/test_axis_arb_mux.py": "0b86995804ace338ad7713757f81aedef0fe944d5f4ebe14735cb0e5e2c05e4c",
+      "tb/axis_async_fifo/test_axis_async_fifo.py": "9ae355ad8377ef6e87a8944ea2cad83bd1715f60e159cfb430f1abce2b0af53a",
+      "tb/axis_broadcast/test_axis_broadcast.py": "69f42e73aacc3c41c173ea2d39dcb8f63d095983316e18530bc97e6f2c131d97",
+      "tb/axis_fifo/test_axis_fifo.py": "64a38e6c2205417be175d9082c25a96dd7c7fa6369a80736293098fac82633a4",
+      "tb/axis_mux/test_axis_mux.py": "318ad615c96070b776ae2270ee77ec05d5ca86643b8159f950928d33b46e1285",
+      "tb/axis_pipeline_register/test_axis_pipeline_register.py": "4afa6d75c56df41e322080c0ad5f04b17c76ffcafc75cc2708cd6b89032795c4",
+      "tb/axis_rate_limit/test_axis_rate_limit.py": "929ebdf659ae2d7b8c652e54b1acdf8133107eb0c2e75231408121a53871804b",
+      "tb/axis_register/test_axis_register.py": "46fd1f60b14f9057694251aa2fc31ea155d54a970adb57197ecf179380e8d0cb",
+      "tb/axis_srl_fifo/test_axis_srl_fifo.py": "a59e6a14fa1e187a903128cd73def11c0801f6a31bfbea002b01253055d41e35"
+    },
+    "license": "MIT",
+    "modules": {
+      "axis_adapter": {
+        "rtl": "rtl/axis_adapter.v",
+        "specification": "Adapt AXI4-Stream between integral-ratio data widths and propagate byte enables and end-of-frame.",
+        "test_specification": "Exercise both width conversion directions, varied frame sizes, source idle cycles, and sink stalls.",
+        "testbench": "tb/axis_adapter/test_axis_adapter.py"
+      },
+      "axis_arb_mux": {
+        "dependencies": [
+          "rtl/arbiter.v",
+          "rtl/priority_encoder.v"
+        ],
+        "rtl": "rtl/axis_arb_mux.v",
+        "specification": "Arbitrate among AXI4-Stream inputs, retaining ownership through the final beat of a frame.",
+        "test_specification": "Exercise competing input frames and verify output data and metadata under idle and backpressure.",
+        "testbench": "tb/axis_arb_mux/test_axis_arb_mux.py"
+      },
+      "axis_async_fifo": {
+        "rtl": "rtl/axis_async_fifo.v",
+        "specification": "Transfer AXI4-Stream frames between separate clock domains with configurable FIFO and frame behavior.",
+        "test_specification": "Exercise an asynchronous stream FIFO with distinct clocks, resets, frame sizes and pause conditions.",
+        "testbench": "tb/axis_async_fifo/test_axis_async_fifo.py"
+      },
+      "axis_broadcast": {
+        "rtl": "rtl/axis_broadcast.v",
+        "specification": "Fan one AXI4-Stream input out to multiple independently stalled outputs.",
+        "test_specification": "Verify every output receives the same frame and metadata when sink readiness varies.",
+        "testbench": "tb/axis_broadcast/test_axis_broadcast.py"
+      },
+      "axis_fifo": {
+        "rtl": "rtl/axis_fifo.v",
+        "specification": "Buffer AXI4-Stream transfers in one clock domain with configurable frame buffering.",
+        "test_specification": "Check payload and sidebands, frame boundaries, and FIFO behavior with source idle and sink pauses.",
+        "testbench": "tb/axis_fifo/test_axis_fifo.py"
+      },
+      "axis_mux": {
+        "rtl": "rtl/axis_mux.v",
+        "specification": "Select one AXI4-Stream input for output and retain selection for the duration of a frame.",
+        "test_specification": "Drive distinct input streams, change the selection between frames, and check payloads at the output.",
+        "testbench": "tb/axis_mux/test_axis_mux.py"
+      },
+      "axis_pipeline_register": {
+        "dependencies": [
+          "rtl/axis_register.v"
+        ],
+        "rtl": "rtl/axis_pipeline_register.v",
+        "specification": "Cascade configurable AXI4-Stream pipeline register stages and preserve the ready/valid handshake.",
+        "test_specification": "Check stream delivery through the configured pipeline stages with and without pauses.",
+        "testbench": "tb/axis_pipeline_register/test_axis_pipeline_register.py"
+      },
+      "axis_rate_limit": {
+        "rtl": "rtl/axis_rate_limit.v",
+        "specification": "Throttle accepted AXI4-Stream transfers to a programmable rate in word or frame mode.",
+        "test_specification": "Exercise word-mode and frame-mode rate settings and verify transferred frames.",
+        "testbench": "tb/axis_rate_limit/test_axis_rate_limit.py"
+      },
+      "axis_register": {
+        "rtl": "rtl/axis_register.v",
+        "specification": "Provide bypass, simple-register and skid-buffer configurations for an AXI4-Stream link.",
+        "test_specification": "Test register types and data widths with frame comparison, user sideband checks and backpressure.",
+        "testbench": "tb/axis_register/test_axis_register.py"
+      },
+      "axis_srl_fifo": {
+        "rtl": "rtl/axis_srl_fifo.v",
+        "specification": "Implement a small shift-register AXI4-Stream FIFO with configurable depth and sidebands.",
+        "test_specification": "Verify delivery of frames for several data widths with idle insertion and sink backpressure.",
+        "testbench": "tb/axis_srl_fifo/test_axis_srl_fifo.py"
+      }
+    },
+    "notice": "COPYING",
+    "repository": "https://github.com/alexforencich/verilog-axis",
+    "revision": "48ff7a7e2ef782cf778d47910cf85835c64b1bce",
+    "split": "train"
+  },
+  "verilog-uart": {
+    "files": {
+      "COPYING": "e976f1560229f2e4259c993745637435e2d8f969c91bf73651443aea4438d142",
+      "rtl/uart_rx.v": "e686104e5ff2d25fa1504e8d08259cef508f2ec9c9e8cfa63364f3fcb39b9f5c",
+      "rtl/uart_tx.v": "e9559ddebf124f8fbface06bf7091296baa78c7acab95a36b40a919663349d34",
+      "tb/uart_rx/test_uart_rx.py": "b0bc11e298f5cd6dec462079f3cb4babcfb127dcf8feca1ba76838c92f5e4c0f",
+      "tb/uart_tx/test_uart_tx.py": "b812887d136ae046981da50f5ec72e7a406d42c7e56cfeba9b7a4e3e944cf798"
+    },
+    "license": "MIT",
+    "modules": {
+      "uart_rx": {
+        "rtl": "rtl/uart_rx.v",
+        "specification": "Receive a UART start bit and LSB-first data, check the stop bit, and expose received words on a stream.",
+        "test_specification": "Drive serial bytes at the configured baud rate and compare them with words observed at the stream output.",
+        "testbench": "tb/uart_rx/test_uart_rx.py"
+      },
+      "uart_tx": {
+        "rtl": "rtl/uart_tx.v",
+        "specification": "Transmit a stream word as a UART start bit, LSB-first data bits, and a stop bit at a programmable prescale.",
+        "test_specification": "Load bytes through the stream interface and verify UART-side reception for sequences of varying length.",
+        "testbench": "tb/uart_tx/test_uart_tx.py"
+      }
+    },
+    "notice": "COPYING",
+    "repository": "https://github.com/alexforencich/verilog-uart",
+    "revision": "1b867e53af738e4a8bc7c839ca2f1c07f40382dc",
+    "split": "validation"
+  }
+}

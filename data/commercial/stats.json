@@ -1,0 +1,27 @@
+{
+  "duplicate_rows": [],
+  "kinds": {
+    "rtl": 13,
+    "testbench": 12
+  },
+  "records": 25,
+  "sha256": {
+    "licenses/spi-slave.txt": "48bb6b06b9973cb687ebee134c2490fed477305aa656e73ed53a7f1bab8212d1",
+    "licenses/verilog-axis.txt": "8ea57f95365e9b16a5b516f422b71269183a1ae53bab5878ae6d69039e58fe77",
+    "licenses/verilog-uart.txt": "e976f1560229f2e4259c993745637435e2d8f969c91bf73651443aea4438d142",
+    "normalized/test.jsonl": "a57231a46d30452c009f33b3bbe7aa75416b0121580729d42cfd4c7ec2713847",
+    "normalized/train.jsonl": "303154df57579e52abbe33e7e1556f32e24a5cb59bf74c9b522f449e631215e8",
+    "normalized/validation.jsonl": "86e80ab8574dcd39c9c3ebc21a4fa352f5731b1fa2d8aa1f8a93c041185859d0",
+    "pretrain/test.jsonl": "6e79901807b365e6266663fcfa210e662067d27a26d9627e1bb477a380598218",
+    "pretrain/train.jsonl": "b9b55408593a6c82d03e13882cde90d0172d11c1978b6764cd24a029afdd511c",
+    "pretrain/validation.jsonl": "e930fb30a45f25e0042455c1dc109c04da5d2b649f5cb997606b66056ac5dda7",
+    "sft/test.jsonl": "e0658eebc4f08e250066be4e784c1fddffc622d570833c71b292ab005ca7bc7d",
+    "sft/train.jsonl": "0373039767a74f88b3baac8ea47912d79b221ee9d3fd8ac5343c0f42e4a58717",
+    "sft/validation.jsonl": "f33d51b1477aae7d21cc160cd56b4cfc349f35a815d65b906487d0afeba07e9a"
+  },
+  "splits": {
+    "test": 1,
+    "train": 20,
+    "validation": 4
+  }
+}

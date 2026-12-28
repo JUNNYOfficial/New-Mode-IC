@@ -2,6 +2,31 @@
 
 集成电路预训练与后训练数据集 · IC corpus for model pretraining and SFT
 
+## v0.2 · 可商用 RTL 与验证语料
+
+[发布包](data/commercial/README.md)新增 **25 条**有明确许可的样本，包括 13 条 Verilog RTL 和 12 条上游自检 cocotb 套件。按上游仓库隔离分区，训练、验证、测试分别为 **20 / 4 / 1**。两种训练格式来自同一批样本。
+
+- [来源审计](SOURCES.md)与[固定版本清单](configs/upstream-rtl.json)记录仓库、文件、版权声明与原始 SHA-256。
+- [预训练 JSONL](data/commercial/pretrain)提供代码文本，[SFT JSONL](data/commercial/sft)提供规范到 RTL 或 testbench 的对话，[统一档案](data/commercial/normalized)保留溯源和逐模块验证结果。
+- [验证回执](data/commercial/verification.json)记录 Icarus Verilog 13.0 的逐模块编译和功能仿真。运行了每个上游 cocotb 套件的一个参数配置，另外对 SPI mode 0 做了两字节接收与片选释放检查。
+- [许可与署名](data/commercial/LICENSES.md)记录上游 MIT 和新增英文任务说明的 CC0-1.0。Hugging Face 发布时上传完整的 `data/commercial/`，保留数据卡、许可和署名文件。v0.1 中文问答归档尚未指定开放许可证，独立保存在 `data/processed/`。
+
+清洗时保留上游字节副本和许可原文，导出统一换行。Verilog 用忽略注释与空白的 token 指纹去重，Python testbench 用换行归一化后的精确指纹去重。发现跨分区重复时停止构建。同一仓库只进入一个分区。验证覆盖、去重和分区的范围以回执及清单为准。
+
+```bash
+# 使用仓库内已提交的验证回执重建或检查发布包
+python3 -m src.upstream
+python3 -m src.upstream --check
+
+# 安装 Icarus Verilog 后，使用独立 Python 环境重跑功能验证
+python3 -m pip install -r validation/requirements.txt
+python3 -m src.verify_rtl
+```
+
+本地定向测试与工具兼容改动在验证脚本及临时副本中可追溯。原始上游文件仍可用清单哈希回读校验。
+
+## v0.1 · 中文知识问答
+
 面向 AI for IC 的中文集成电路数据集。v0.1 包含 32 条原创技术问答，覆盖数字 RTL、静态时序分析、跨时钟域、功能验证、DFT 和物理设计。
 
 参考 [New-Mode-Math](https://github.com/JUNNYOfficial/New-Mode-Math) 的来源注册、统一 schema、清洗、分区和质量标记流程。样本由本项目编写，未引入参考仓库的语料。
