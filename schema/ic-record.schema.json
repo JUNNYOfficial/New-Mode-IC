@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "IC corpus record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "family", "topic", "split", "question", "answer", "language", "source", "source_row", "quality"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^ic-[0-9]{3,}$"},
+    "family": {"type": "string", "pattern": "^[a-z]+(-[a-z]+)*$"},
+    "topic": {"enum": ["rtl", "timing", "cdc", "verification", "dft", "physical_design"]},
+    "split": {"enum": ["train", "validation", "test"]},
+    "question": {"type": "string", "minLength": 1},
+    "answer": {"type": "string", "minLength": 1},
+    "language": {"const": "zh-CN"},
+    "source": {"type": "string", "minLength": 1},
+    "source_row": {"type": "integer", "minimum": 2},
+    "quality": {"const": "structural_checks_only"}
+  }
+}

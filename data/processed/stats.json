@@ -1,0 +1,46 @@
+{
+  "families": 32,
+  "records": 32,
+  "sha256": {
+    "normalized/test.jsonl": "b5f0bcf8234ced68c546d4d42bcce2e7a8375f1b3ee513a8245f5c9539061235",
+    "normalized/train.jsonl": "a9b01bdb2e83ff53121359337e7c8e132d6ffc678806266e3e04c70ba4a1ada9",
+    "normalized/validation.jsonl": "6531b4195210a24617ff3a13376e796b245188473bbca895c45e61f0a7428cbd",
+    "pretrain/test.jsonl": "2c5afcba2755e525cb3980647cfea56ea25a66ec4eda9c3830d530dbd1418bd7",
+    "pretrain/train.jsonl": "31900554028044ad100bb994399c979163c3d6463316be93053d58841b0652a6",
+    "pretrain/validation.jsonl": "f5b5aa4740bb5ecd8e32053166faebdfc975487cb1c7c20fcb6d5a13c3f3f620",
+    "sft/test.jsonl": "38c4e4dc27d66303da4d4d390dd15d3e9b61f8433d7fdd18a830dc0413b09da2",
+    "sft/train.jsonl": "1d58e7f17a123df77fc6f11489d1c6be79c90b2689dfa1217d44b5f181ad804b",
+    "sft/validation.jsonl": "e423c91d4460633f0de53a18e1417b5efe2a5da20e9706dcd6e88a4db1bbd462"
+  },
+  "splits": {
+    "test": {
+      "count": 4,
+      "topics": {
+        "cdc": 1,
+        "physical_design": 1,
+        "rtl": 1,
+        "verification": 1
+      }
+    },
+    "train": {
+      "count": 24,
+      "topics": {
+        "cdc": 4,
+        "dft": 2,
+        "physical_design": 3,
+        "rtl": 8,
+        "timing": 4,
+        "verification": 3
+      }
+    },
+    "validation": {
+      "count": 4,
+      "topics": {
+        "dft": 1,
+        "physical_design": 1,
+        "rtl": 1,
+        "timing": 1
+      }
+    }
+  }
+}
