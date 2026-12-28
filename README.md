@@ -66,3 +66,7 @@ python3 -m src.build --check
 [来源注册表](configs/datasets.json) 记录样本的出处。[统一 schema](schema/ic-record.schema.json) 定义归档格式。[统计与 SHA-256](data/processed/stats.json) 记录生成结果。
 
 校验包括必填字段、ID 和规范化问题重复、任务族跨分区，以及导出文件逐字节复现。样本的质量标记为 `structural_checks_only`，尚未进行 EDA 工具验证和独立专家评审。数据集尚未指定开放许可证。
+
+## 独立评测
+
+[评测目录](data/evaluation/README.md)保留 RTL PPA Reviewed 的 41 条原始评测 RTL，以及 VeriScope 官方 GitHub 的两道公开样题。文件附上来源、许可和 Icarus 验证回执。此目录不参与预训练及 SFT 数据构建。

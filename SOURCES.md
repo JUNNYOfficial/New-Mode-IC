@@ -25,3 +25,10 @@
 | [hdl-corpus](https://huggingface.co/datasets/lumees/hdl-corpus) | 排除 | 数据卡明确要求审核访问，并限制使用该语料训练、微调或蒸馏模型。 |
 
 可浏览公开数据卡和部分样本预览。匿名原始文件下载及 Dataset Viewer API 请求在当前执行环境均连接超时。本轮新增语料 0 条，无新增 EDA 结果。
+
+## 上游原件及评测复核
+
+- **RTL PPA Reviewed** 已将发布预览中的全部 41 个 `rtl_id` 与 MIT 许可的固定版本 RTL-OPT 原件精确匹配。记录逐文件路径、版权覆盖、源哈希和 Icarus 编译结果。
+- **VeriScope** 已从作者 GitHub 固定版本核对并仿真两道公开样题。Harvard Dataverse v2 的元数据和打包下载端点均返回 HTTP 403，本轮未纳入其余题目。
+
+两套样本均收录于 [独立评测目录](data/evaluation/README.md)。
