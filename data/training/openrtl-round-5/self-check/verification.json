@@ -1,0 +1,17 @@
+{
+  "compile": "passed",
+  "fixture_sha256": "397d1d2588935d58cd878e85a129220aaead141ff8429e1610392c08c2dc86fc",
+  "input_sha256": {
+    "alu.v": "88d11663193e1ffab90d36973052746f1586180b3903b1bd742c6eb95e03ec69",
+    "arithmetic_unit.v": "0f00dfcd4323ee2869c7c1b5b74b9dd4a88928cecc10d816020ffc9205b72aa0",
+    "full_adder.v": "d56ee78b410030b9223ecccc1bfcb765b05a93c1c8252f49d5f871e5c476bc79",
+    "half_adder.v": "e142e188b767d0bcfbf5428fcecde5a90fb3da29fe8e34eeb324e318e82ad446",
+    "logical_unit.v": "170093314af324333a00fc650df4e95af07f7ded8e2adb836bb629a030e9d797",
+    "ripple_adder_4bit.v": "f982de8c6b4ea8c629ae1692df31e7e986b1e0f832fa9579fb55eede055b882f",
+    "ripple_adder_8bit.v": "c0701146d9da6e7aaa2ceb119af1b9e9b583395f1d56fced72cd76445a4dc815",
+    "shift_unit.v": "acec1c9fc9f3f957abdbf7437a4c2730592a1b2133322004ab7b3dd58bccea8b"
+  },
+  "simulation": "passed",
+  "source": "https://github.com/sidhantborkar16/8bit_ALU/blob/9cc1babadecb510d8c31a505f4d2a63f85e21456/",
+  "vectors": 524288
+}
