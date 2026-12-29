@@ -30,6 +30,15 @@
     "OpenRTL round 2": {
       "training_only": 41
     },
+    "OpenRTL round 3": {
+      "training_only": 25
+    },
+    "OpenRTL round 4": {
+      "training_only": 59
+    },
+    "OpenRTL round 5": {
+      "training_only": 18
+    },
     "Original Chinese QA": {
       "internal_only_license_and_expert_review_pending": 32
     },
@@ -109,7 +118,7 @@
       "training_only_verified_subsets": 1
     }
   },
-  "record_count": 2562,
+  "record_count": 2664,
   "standard_version": "1.0.0",
   "veriscope_by_tier": {
     "L1": {

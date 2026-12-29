@@ -2,6 +2,7 @@
 
 import argparse
 from collections import Counter
+import gzip
 import hashlib
 import json
 from pathlib import Path, PurePosixPath
@@ -118,13 +119,23 @@ def main():
     parser.add_argument("archives", type=Path)
     parser.add_argument("waveform_shards", type=Path)
     parser.add_argument("--out", type=Path, default=ROOT / "data/training/openrtl-round-2")
+    parser.add_argument("--sources", type=Path, help="JSON mapping from repository to [commit, archive stem]")
+    parser.add_argument("--exclude-existing", action="store_true",
+                        help="Filter overlaps with existing RTL training and independent evaluation")
+    parser.add_argument("--prior-round", action="append", default=[], help="Additional existing training package name for deduplication")
     args = parser.parse_args()
+    sources = json.loads(args.sources.read_text(encoding="utf-8")) if args.sources else SOURCES
+    for repo, (revision, short) in sources.items():
+        if (not re.fullmatch(r"[\w.-]+/[\w.-]+", repo)
+                or not re.fullmatch(r"[0-9a-f]{40}", revision)
+                or not re.fullmatch(r"[A-Za-z0-9_-]+", short)):
+            parser.error(f"Invalid pinned source: {repo}")
     releases, holds = {}, {}
     args.out.mkdir(parents=True, exist_ok=True)
-    for repo, (revision, short) in SOURCES.items():
+    for repo, (revision, short) in sources.items():
         try:
             files, license_file, notice = read_release(args.archives / f"{short}.tgz")
-        except (OSError, ValueError, tarfile.TarError) as error:
+        except (OSError, EOFError, ValueError, tarfile.TarError) as error:
             holds[repo] = str(error)
             continue
         releases[repo] = (files, license_file, notice)
@@ -135,7 +146,7 @@ def main():
                 repo = row["repo_full_name"]
                 if repo not in releases:
                     continue
-                revision, short = SOURCES[repo]
+                revision, short = sources[repo]
                 if row["commit_sha"] != revision:
                     continue
                 files, license_file, notice = releases[repo]
@@ -169,16 +180,50 @@ def main():
                                     {"role": "user", "content": prompt},
                                     {"role": "assistant", "content": f"```verilog\n{notice_lines}\n\n{bundle[tb]}\n```"},
                                 ]})
+    duplicates = {"pretrain": 0, "sft": 0}
+    if args.exclude_existing:
+        rtl, benches = set(), set()
+        for package in ("openrtl-round-2", "zubax-waveform", "helioslm-fifo", *args.prior_round):
+            directory = ROOT / "data/training" / package
+            for line in (directory / "pretrain.jsonl").read_text().splitlines():
+                rtl.add(fingerprint(json.loads(line)["text"], "verilog"))
+            for line in (directory / "sft.jsonl").read_text().splitlines():
+                answer = json.loads(line)["messages"][-1]["content"]
+                benches.add(fingerprint(answer.split("\n", 1)[-1].removesuffix("\n```"), "verilog"))
+        for path in (ROOT / "data/commercial/normalized").glob("*.jsonl"):
+            for line in path.read_text().splitlines():
+                row = json.loads(line)
+                if row["language"] == "verilog":
+                    rtl.add(fingerprint(row["code"], "verilog"))
+        for line in (ROOT / "data/evaluation/rtl-opt/evaluation.jsonl").read_text().splitlines():
+            rtl.add(fingerprint(json.loads(line)["rtl"], "verilog"))
+        for path in (ROOT / "data/evaluation/veriscope").glob("test-L*.jsonl.gz"):
+            with gzip.open(path, "rt", encoding="utf-8") as stream:
+                for line in stream:
+                    benches.add(fingerprint(json.loads(line)["testbench"], "verilog"))
+        duplicates["pretrain"] = len(records.keys() & (rtl | benches))
+        records = {key: record for key, record in records.items() if key not in rtl | benches}
+        distinct = []
+        for record in sft:
+            answer = record["messages"][-1]["content"].split("\n", 1)[-1].removesuffix("\n```")
+            key = fingerprint(answer, "verilog")
+            if key in benches or key in rtl:
+                duplicates["sft"] += 1
+                continue
+            benches.add(key)
+            distinct.append(record)
+        sft = distinct
     outputs = {"pretrain.jsonl": jsonl(records.values()), "sft.jsonl": jsonl(sft)}
     for name, contents in outputs.items():
         (args.out / name).write_bytes(contents.encode())
     for repo, (_, license_file, _) in releases.items():
-        _, short = SOURCES[repo]
+        _, short = sources[repo]
         destination = args.out / "licenses" / f"{short}.txt"
         destination.parent.mkdir(exist_ok=True)
         destination.write_bytes(releases[repo][0][license_file])
     report = {
         "waveform_index_revision": HUB_REVISION, "source_holds": holds, "results": results,
+        "duplicates_excluded": duplicates,
         "row_counts": {"pretrain": len(records), "sft": len(sft)},
         "compile": dict(Counter(row["compile"] for row in results.values())),
         "simulation": dict(Counter(row["simulation"] for row in results.values())),

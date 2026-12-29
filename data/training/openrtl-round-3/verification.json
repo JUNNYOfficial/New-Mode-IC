@@ -1,0 +1,335 @@
+{
+  "compile": {
+    "failed": 6,
+    "not_run": 8,
+    "passed": 20
+  },
+  "duplicates_excluded": {
+    "pretrain": 0,
+    "sft": 0
+  },
+  "output_sha256": {
+    "pretrain.jsonl": "2fa3550c8cbd4771a860431b9505e5cba33dfb7793c34b57e164cdc6b15ef2b7",
+    "sft.jsonl": "06a186e18db692cdfbbc3e9ac5e2ed0d51a826d7c310a0e0c8d6bdef458fc3fe"
+  },
+  "results": {
+    "05cb9ff08b9b09e3": {
+      "compile": "passed",
+      "files_matched": 8,
+      "reason": "No explicit self-check success criterion",
+      "repo": "leenisha20/cordic-verilog",
+      "revision": "92c002148d726ceaeff603188df2ede1ae35c82a",
+      "simulation": "not_run",
+      "tb": "tb/tb_sweep.v"
+    },
+    "11689cfbf7e525f3": {
+      "compile": "passed",
+      "files_matched": 6,
+      "reason": "No explicit self-check success criterion",
+      "repo": "amclain/verilog-uart",
+      "revision": "4875861ba719a6ab305b1d5bbbdc62c0e32c1c65",
+      "simulation": "not_run",
+      "tb": "test/uart_rx/uart_rx_read_8x_test.v"
+    },
+    "12e8f0989a3e9bd5": {
+      "compile": "not_run",
+      "files_matched": 9,
+      "reason": "External dependency or file access",
+      "repo": "bmartini/stream-filter",
+      "revision": "67d43d785946342a32942224a0be86fe6bbe1eaf",
+      "simulation": "not_run",
+      "tb": "hdl/delay_tb.v"
+    },
+    "1f30d37ffd4db66a": {
+      "compile": "passed",
+      "files_matched": 8,
+      "log": "PASS: Reset test\nPASS: First-stage delay test\nPASS: Two-stage propagation test\nPASS: Second Gray value propagation test\nPASS: Multiple Gray pointer propagation test\nPASS: Asynchronous reset test\nPASS: Resume-after-reset test\n-----------------------------------------\nALL GRAY SYNCHRONIZER TESTS PASSED\n-----------------------------------------\ntb/tb_gray_sync.v:231: $finish called at 116000 (1ps)\n",
+      "repo": "neuraltamash/Asynchronous-FIFO",
+      "revision": "c8ffb9d640495c08a1588e40b14d84347dd67fce",
+      "simulation": "passed",
+      "tb": "tb/tb_gray_sync.v"
+    },
+    "21428dcceee4157c": {
+      "compile": "not_run",
+      "files_matched": 9,
+      "reason": "External dependency or file access",
+      "repo": "bmartini/stream-filter",
+      "revision": "67d43d785946342a32942224a0be86fe6bbe1eaf",
+      "simulation": "not_run",
+      "tb": "hdl/group_add_tb.v"
+    },
+    "24d4d66e8ebfbe42": {
+      "compile": "failed",
+      "files_matched": 3,
+      "reason": "example4/ad7490_model.v:17: error: 'spi_miso' has already been declared in this scope.\nexample4/ad7490_model.v:12:      : It was declared here as a net.\nexample4/ad7490_spi.v:36: error: 'pready' has already been declared in this scope.\nexample4/ad7490_spi.v:21:      : It was declared here as a net.\nexample4/ad7490_spi.v:37: error: 'perr' has already been declared in this scope.\nexample4/ad7490_spi.v:22:      : It was declared here as a net.\n",
+      "repo": "bustedwing1/iverilog-examples",
+      "revision": "808bdc0b13bd4cbfeec56b374456d943c4b227eb",
+      "simulation": "not_run",
+      "tb": "example4/ad7490_spi_tb.v"
+    },
+    "29f4ec3502eef28e": {
+      "compile": "failed",
+      "files_matched": 2,
+      "reason": "example6b-apb_adcfifo/apb_adcfifo.v:31: error: 'perr' has already been declared in this scope.\nexample6b-apb_adcfifo/apb_adcfifo.v:20:      : It was declared here as a net.\n",
+      "repo": "bustedwing1/iverilog-examples",
+      "revision": "808bdc0b13bd4cbfeec56b374456d943c4b227eb",
+      "simulation": "not_run",
+      "tb": "example6b-apb_adcfifo/apb_adcfifo_tb.v"
+    },
+    "371995a83b6991ab": {
+      "compile": "passed",
+      "files_matched": 8,
+      "log": "PASS: Reset test\nPASS: Write disabled test\nPASS: Single write test\nPASS: Multiple write test\nPASS: FULL protection test\nPASS: Resume-after-FULL test\nPASS: Wraparound / Gray-code test\n-----------------------------------------\nALL WRITE POINTER TESTS PASSED\n-----------------------------------------\ntb/tb_fifo_write_ptr.v:215: $finish called at 336000 (1ps)\n",
+      "repo": "neuraltamash/Asynchronous-FIFO",
+      "revision": "c8ffb9d640495c08a1588e40b14d84347dd67fce",
+      "simulation": "passed",
+      "tb": "tb/tb_fifo_write_ptr.v"
+    },
+    "459da0be2b82aff0": {
+      "compile": "not_run",
+      "files_matched": 9,
+      "reason": "External dependency or file access",
+      "repo": "bmartini/stream-filter",
+      "revision": "67d43d785946342a32942224a0be86fe6bbe1eaf",
+      "simulation": "not_run",
+      "tb": "hdl/multiply_add_tb.v"
+    },
+    "47a264aee3114afc": {
+      "compile": "passed",
+      "files_matched": 8,
+      "log": "PASS: Reset test\nPASS: Single write / EMPTY clearing test\nPASS: Single read / EMPTY assertion test\nPASS: Underflow protection test\nPASS: FIFO ordering test\nPASS: FIFO FULL detection test\nPASS: Overflow protection test\nPASS: FIFO full-to-empty drain test\nPASS: Second underflow protection test\nPASS: Pointer and memory wraparound test\n\n================================================\n       ALL ASYNCHRONOUS FIFO TESTS PASSED\n================================================\ntb/tb_async_fifo.v:425: $finish called at 1505000 (1ps)\n",
+      "repo": "neuraltamash/Asynchronous-FIFO",
+      "revision": "c8ffb9d640495c08a1588e40b14d84347dd67fce",
+      "simulation": "passed",
+      "tb": "tb/tb_async_fifo.v"
+    },
+    "49fb0ec3be1ee5d4": {
+      "compile": "passed",
+      "files_matched": 8,
+      "reason": "No explicit self-check success criterion",
+      "repo": "leenisha20/cordic-verilog",
+      "revision": "92c002148d726ceaeff603188df2ede1ae35c82a",
+      "simulation": "not_run",
+      "tb": "tb/tb_pipe.v"
+    },
+    "51d5ba569dfd262b": {
+      "compile": "failed",
+      "files_matched": 3,
+      "reason": "example3-adc_spi/ad7490_model.v:17: error: 'spi_miso' has already been declared in this scope.\nexample3-adc_spi/ad7490_model.v:12:      : It was declared here as a net.\nexample3-adc_spi/ad7490_spi.v:36: error: 'pready' has already been declared in this scope.\nexample3-adc_spi/ad7490_spi.v:21:      : It was declared here as a net.\nexample3-adc_spi/ad7490_spi.v:37: error: 'perr' has already been declared in this scope.\nexample3-adc_spi/ad7490_spi.v:22:      : It was declared here as a net.\n",
+      "repo": "bustedwing1/iverilog-examples",
+      "revision": "808bdc0b13bd4cbfeec56b374456d943c4b227eb",
+      "simulation": "not_run",
+      "tb": "example3-adc_spi/ad7490_spi_tb.v"
+    },
+    "590f5c867f43eb78": {
+      "compile": "passed",
+      "files_matched": 6,
+      "reason": "No explicit self-check success criterion",
+      "repo": "amclain/verilog-uart",
+      "revision": "4875861ba719a6ab305b1d5bbbdc62c0e32c1c65",
+      "simulation": "not_run",
+      "tb": "test/uart_rx/uart_rx_read_2x_test.v"
+    },
+    "5963e2157dd6dbd5": {
+      "compile": "passed",
+      "files_matched": 8,
+      "reason": "No explicit self-check success criterion",
+      "repo": "leenisha20/cordic-verilog",
+      "revision": "92c002148d726ceaeff603188df2ede1ae35c82a",
+      "simulation": "not_run",
+      "tb": "tb/tb_sensor.v"
+    },
+    "5d1e067c21c6eb78": {
+      "compile": "failed",
+      "files_matched": 2,
+      "reason": "example1-blinky/blinky.v:26: error: 'led' has already been declared in this scope.\nexample1-blinky/blinky.v:21:      : It was declared here as a net.\n",
+      "repo": "bustedwing1/iverilog-examples",
+      "revision": "808bdc0b13bd4cbfeec56b374456d943c4b227eb",
+      "simulation": "not_run",
+      "tb": "example1-blinky/blinky_tb.v"
+    },
+    "6b8dcb75550856ed": {
+      "compile": "not_run",
+      "files_matched": 9,
+      "reason": "External dependency or file access",
+      "repo": "bmartini/stream-filter",
+      "revision": "67d43d785946342a32942224a0be86fe6bbe1eaf",
+      "simulation": "not_run",
+      "tb": "hdl/delay_mem_tb.v"
+    },
+    "766976399f90447f": {
+      "compile": "not_run",
+      "files_matched": 9,
+      "reason": "External dependency or file access",
+      "repo": "bmartini/stream-filter",
+      "revision": "67d43d785946342a32942224a0be86fe6bbe1eaf",
+      "simulation": "not_run",
+      "tb": "hdl/stream_filter_tb.v"
+    },
+    "841fc0a87e9d1d63": {
+      "compile": "failed",
+      "files_matched": 2,
+      "reason": "example6a-apb_ram/apb_ram.v:26: error: 'pready' has already been declared in this scope.\nexample6a-apb_ram/apb_ram.v:18:      : It was declared here as a net.\nexample6a-apb_ram/apb_ram.v:27: error: 'perr' has already been declared in this scope.\nexample6a-apb_ram/apb_ram.v:19:      : It was declared here as a net.\n",
+      "repo": "bustedwing1/iverilog-examples",
+      "revision": "808bdc0b13bd4cbfeec56b374456d943c4b227eb",
+      "simulation": "not_run",
+      "tb": "example6a-apb_ram/apb_ram_tb.v"
+    },
+    "8b67a309ff347bf4": {
+      "compile": "failed",
+      "files_matched": 2,
+      "reason": "example2-apb_blinky/apb_blinky.v:33: error: 'prdata' has already been declared in this scope.\nexample2-apb_blinky/apb_blinky.v:20:      : It was declared here as a net.\nexample2-apb_blinky/apb_blinky.v:34: error: 'pready' has already been declared in this scope.\nexample2-apb_blinky/apb_blinky.v:21:      : It was declared here as a net.\nexample2-apb_blinky/apb_blinky.v:35: error: 'perr' has already been declared in this scope.\nexample2-apb_blinky/apb_blinky.v:22:      : It was declared here as a net.\nexample2-apb_blinky/apb_blinky.v:63: error: 'led' has already been declared in this scope.\nexample2-apb_blinky/apb_blinky.v:24:      : It was dec",
+      "repo": "bustedwing1/iverilog-examples",
+      "revision": "808bdc0b13bd4cbfeec56b374456d943c4b227eb",
+      "simulation": "not_run",
+      "tb": "example2-apb_blinky/apb_blinky_tb.v"
+    },
+    "a0b8213e7c4126e1": {
+      "compile": "passed",
+      "files_matched": 8,
+      "reason": "No explicit self-check success criterion",
+      "repo": "leenisha20/cordic-verilog",
+      "revision": "92c002148d726ceaeff603188df2ede1ae35c82a",
+      "simulation": "not_run",
+      "tb": "tb/tb_vec.v"
+    },
+    "a97319564614672b": {
+      "compile": "passed",
+      "files_matched": 6,
+      "reason": "No explicit self-check success criterion",
+      "repo": "amclain/verilog-uart",
+      "revision": "4875861ba719a6ab305b1d5bbbdc62c0e32c1c65",
+      "simulation": "not_run",
+      "tb": "test/uart_tx/uart_tx_overwrite_test.v"
+    },
+    "b035f5580a48446e": {
+      "compile": "not_run",
+      "files_matched": 9,
+      "reason": "External dependency or file access",
+      "repo": "bmartini/stream-filter",
+      "revision": "67d43d785946342a32942224a0be86fe6bbe1eaf",
+      "simulation": "not_run",
+      "tb": "hdl/clip_tb.v"
+    },
+    "b4d804af4809590f": {
+      "compile": "passed",
+      "files_matched": 6,
+      "reason": "No explicit self-check success criterion",
+      "repo": "amclain/verilog-uart",
+      "revision": "4875861ba719a6ab305b1d5bbbdc62c0e32c1c65",
+      "simulation": "not_run",
+      "tb": "test/uart_rx/uart_rx_invalid_start_bit_test.v"
+    },
+    "c12a174a1825ac67": {
+      "compile": "passed",
+      "files_matched": 8,
+      "log": "PASS: Reset test\nPASS: EMPTY protection test\nPASS: Read disabled test\nPASS: Single read / EMPTY assertion test\nPASS: Multiple-data availability test\nPASS: Multiple read test\nPASS: Last-item / EMPTY transition test\nPASS: Underflow protection test\nPASS: Pointer reached 31 test\nPASS: Wrapped entry availability test\nPASS: Pointer wraparound test\n-----------------------------------------------\nALL READ CONTROLLER TESTS PASSED\n-----------------------------------------------\ntb/tb_fifo_read_ctrl.v:395: $finish called at 386000 (1ps)\n",
+      "repo": "neuraltamash/Asynchronous-FIFO",
+      "revision": "c8ffb9d640495c08a1588e40b14d84347dd67fce",
+      "simulation": "passed",
+      "tb": "tb/tb_fifo_read_ctrl.v"
+    },
+    "c8209b7cb5e6fad0": {
+      "compile": "passed",
+      "files_matched": 6,
+      "reason": "No explicit self-check success criterion",
+      "repo": "amclain/verilog-uart",
+      "revision": "4875861ba719a6ab305b1d5bbbdc62c0e32c1c65",
+      "simulation": "not_run",
+      "tb": "test/uart_rx/uart_rx_overwrite_test.v"
+    },
+    "cb231b6a75aa4dd8": {
+      "compile": "passed",
+      "files_matched": 8,
+      "log": "PASS: Reset test\nPASS: EMPTY protection test\nPASS: Read disabled test\nPASS: Single read test\nPASS: Multiple read test\nPASS: EMPTY protection after multiple reads\nPASS: Resume-after-EMPTY test\nPASS: Wraparound / Gray-code test\n-----------------------------------------\nALL READ POINTER TESTS PASSED\n-----------------------------------------\ntb/tb_fifo_read_ptr.v:228: $finish called at 346000 (1ps)\n",
+      "repo": "neuraltamash/Asynchronous-FIFO",
+      "revision": "c8ffb9d640495c08a1588e40b14d84347dd67fce",
+      "simulation": "passed",
+      "tb": "tb/tb_fifo_read_ptr.v"
+    },
+    "cc9efcfa86e2c3a5": {
+      "compile": "passed",
+      "files_matched": 6,
+      "reason": "No explicit self-check success criterion",
+      "repo": "amclain/verilog-uart",
+      "revision": "4875861ba719a6ab305b1d5bbbdc62c0e32c1c65",
+      "simulation": "not_run",
+      "tb": "test/uart_tx/uart_tx_parity_test.v"
+    },
+    "d1ac4b5a2188237d": {
+      "compile": "passed",
+      "files_matched": 6,
+      "reason": "No explicit self-check success criterion",
+      "repo": "amclain/verilog-uart",
+      "revision": "4875861ba719a6ab305b1d5bbbdc62c0e32c1c65",
+      "simulation": "not_run",
+      "tb": "test/uart_rx/uart_rx_ack_oneshot_test.v"
+    },
+    "db41db968288f738": {
+      "compile": "passed",
+      "files_matched": 8,
+      "reason": "No explicit self-check success criterion",
+      "repo": "leenisha20/cordic-verilog",
+      "revision": "92c002148d726ceaeff603188df2ede1ae35c82a",
+      "simulation": "not_run",
+      "tb": "tb/tb_nco.v"
+    },
+    "e032a067cc0e22d9": {
+      "compile": "passed",
+      "files_matched": 8,
+      "log": "PASS: Write all memory locations test\nPASS: Read all memory locations test\nPASS: Read-enable protection test\nPASS: Memory overwrite test\nPASS: Overwritten data verification test\nPASS: Non-overwritten data preservation test\nPASS: Address wraparound test\nPASS: Independent clock-domain test\nPASS: Simultaneous read/write test\nPASS: Final data integrity test\n\n===============================================\n      ALL FIFO MEMORY TESTS PASSED\n===============================================\ntb/tb_fifo_mem.v:375: $finish called at 820000 (1ps)\n",
+      "repo": "neuraltamash/Asynchronous-FIFO",
+      "revision": "c8ffb9d640495c08a1588e40b14d84347dd67fce",
+      "simulation": "passed",
+      "tb": "tb/tb_fifo_mem.v"
+    },
+    "e4a09c753821b498": {
+      "compile": "passed",
+      "files_matched": 8,
+      "reason": "No explicit self-check success criterion",
+      "repo": "leenisha20/cordic-verilog",
+      "revision": "92c002148d726ceaeff603188df2ede1ae35c82a",
+      "simulation": "not_run",
+      "tb": "tb/tb_cordic.v"
+    },
+    "efef8c0653ad4db8": {
+      "compile": "passed",
+      "files_matched": 6,
+      "reason": "No explicit self-check success criterion",
+      "repo": "amclain/verilog-uart",
+      "revision": "4875861ba719a6ab305b1d5bbbdc62c0e32c1c65",
+      "simulation": "not_run",
+      "tb": "test/uart_rx/uart_rx_parity_test.v"
+    },
+    "fa40d93e93df633a": {
+      "compile": "not_run",
+      "files_matched": 9,
+      "reason": "External dependency or file access",
+      "repo": "bmartini/stream-filter",
+      "revision": "67d43d785946342a32942224a0be86fe6bbe1eaf",
+      "simulation": "not_run",
+      "tb": "hdl/filter_tb.v"
+    },
+    "fb1731167b3cf86b": {
+      "compile": "not_run",
+      "files_matched": 9,
+      "reason": "External dependency or file access",
+      "repo": "bmartini/stream-filter",
+      "revision": "67d43d785946342a32942224a0be86fe6bbe1eaf",
+      "simulation": "not_run",
+      "tb": "hdl/rescale_tb.v"
+    }
+  },
+  "row_counts": {
+    "pretrain": 19,
+    "sft": 6
+  },
+  "simulation": {
+    "not_run": 28,
+    "passed": 6
+  },
+  "source_holds": {
+    "KorotkiyEugene/digital_lab": "Compressed file ended before the end-of-stream marker was reached"
+  },
+  "waveform_index_revision": "41e578163f846962a95ba315a32b19fd886e0309"
+}

@@ -1,0 +1,26 @@
+{
+  "bmartini/cnn-coprocessor": [
+    "fd6c5f90c2ae5882a803068164dec9c0a9424a61",
+    "source-1"
+  ],
+  "viktor-prutyanov/drec-fpga-intro": [
+    "47177d14f062524c953dbc61cd96d7a47578d748",
+    "source-2"
+  ],
+  "Arihant-A/IEEE_754_FLOATING_POINT_UNIT_COMPLETE": [
+    "5fd37c8ee1e5a7c9cadc836233d34c42a6cc6413",
+    "source-3"
+  ],
+  "wen-ethan/serial-vga-display": [
+    "1c84aefe93236760607ef0c15199e2ad78fe850f",
+    "source-4"
+  ],
+  "meg-chang/asynchronous-fifo": [
+    "934d5573c31c377f009977d23aae80c459a3519f",
+    "source-5"
+  ],
+  "YuseiIto/rpn-uart-verilog": [
+    "806aa34c72a0fee45797ebeb8f4382b845b1dc20",
+    "source-6"
+  ]
+}

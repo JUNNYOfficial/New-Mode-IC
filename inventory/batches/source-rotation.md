@@ -21,3 +21,11 @@
 ## 统一评测标准下的待核轮转
 
 [本轮回执](pending-review.json)记录 7 个候选的证据、具体缺口和复核状态，并同步到[候选筛选表](../evaluation-screen.csv)。SKY130 按逐单元清单排除别名，Spikenaut 保持真实硬件候选分区。Icarus Verilog 13.0 复跑独立评测，与已登记的逐题回执一致。
+
+## OpenRTL 第三轮
+
+按固定提交复核 6 个来源。5 个取得完整 MIT 上游归档，1 个归档不完整。对通过核查的原件编译和筛选，形成 [19 条预训练、6 条 SFT](../../data/training/openrtl-round-3/README.md)。
+
+## OpenRTL 第四、五轮
+
+[第四轮](../../data/training/openrtl-round-4/README.md)导出 51 条预训练、8 条 SFT。[第五轮](../../data/training/openrtl-round-5/README.md)导出 18 条预训练，可用于 SFT 的自检通过数为 0。

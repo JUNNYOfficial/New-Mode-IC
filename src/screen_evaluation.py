@@ -143,6 +143,9 @@ def screen():
     training = ROOT / "data/training"
     for package, source in (
         ("zubax-waveform", "OpenRTL Zubax"), ("openrtl-round-2", "OpenRTL round 2"),
+        ("openrtl-round-3", "OpenRTL round 3"),
+        ("openrtl-round-4", "OpenRTL round 4"),
+        ("openrtl-round-5", "OpenRTL round 5"),
         ("helioslm-fifo", "HeliosLM FIFO"),
     ):
         directory = training / package

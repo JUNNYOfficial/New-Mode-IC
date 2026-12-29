@@ -1,0 +1,26 @@
+{
+  "sidhantborkar16/8bit_ALU": [
+    "9cc1babadecb510d8c31a505f4d2a63f85e21456",
+    "source-1"
+  ],
+  "sidhantborkar16/Verilog-Memory-Design-and-FIFO": [
+    "ace556afb33a126fd210d0cb8e59a46172d98da0",
+    "source-2"
+  ],
+  "YashRaghuvanshi/I2C_Controller": [
+    "a58fd2b5111c7194e14059131e8ce8fbb7e2ae80",
+    "source-3"
+  ],
+  "kira-parth/SPI-Master-Core-with-APB2-Bus-Interface-": [
+    "e582c4edd64a5ad0e1b108736307c1356348c6de",
+    "source-4"
+  ],
+  "pikamonvvs/UART-Controller": [
+    "70229d81a01bd497b40135ecad295d4f50ecd0da",
+    "source-5"
+  ],
+  "XOR-27-02/CORDIC_FPGA": [
+    "c2cb54752adf67c65b118434af2b68bb25279037",
+    "source-6"
+  ]
+}

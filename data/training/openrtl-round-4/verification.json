@@ -1,0 +1,378 @@
+{
+  "compile": {
+    "failed": 2,
+    "not_run": 8,
+    "passed": 29
+  },
+  "duplicates_excluded": {
+    "pretrain": 0,
+    "sft": 0
+  },
+  "output_sha256": {
+    "pretrain.jsonl": "a5b1f8a213f5ad6bfdbf919df8d49657aac317e000332f88d2173452b3e26df5",
+    "sft.jsonl": "8fd75daf4450c92afeed786fd1750b6da4b7c21617f15967b5eb53c6eb2f2623"
+  },
+  "results": {
+    "02f195d40bb7225c": {
+      "compile": "failed",
+      "files_matched": 6,
+      "reason": "examples/2019/03_counter/counter.v:15: error: Unable to bind wire/reg/memory `cnt' in `testbench.counter'\nexamples/2019/03_counter/counter.v:17:      : A symbol with that name was declared here. Check for declaration after use.\nexamples/2019/03_counter/counter.v:15: error: Unable to elaborate r-value: (cnt)==('sd9)\n2 error(s) during elaboration.\n",
+      "repo": "viktor-prutyanov/drec-fpga-intro",
+      "revision": "47177d14f062524c953dbc61cd96d7a47578d748",
+      "simulation": "not_run",
+      "tb": "examples/2019/03_counter/testbench.v"
+    },
+    "0681167f5b96c5e1": {
+      "compile": "passed",
+      "files_matched": 5,
+      "log": "VCD info: dumpfile wave.vcd opened for output.\nPASS gray=0000 -> bin=0000\nPASS gray=0001 -> bin=0001\nPASS gray=0010 -> bin=0011\nPASS gray=0011 -> bin=0010\nPASS gray=0100 -> bin=0111\nPASS gray=0101 -> bin=0110\nPASS gray=0110 -> bin=0100\nPASS gray=0111 -> bin=0101\nPASS gray=1000 -> bin=1111\nPASS gray=1001 -> bin=1110\nPASS gray=1010 -> bin=1100\nPASS gray=1011 -> bin=1101\nPASS gray=1100 -> bin=1000\nPASS gray=1101 -> bin=1001\nPASS gray=1110 -> bin=1011\nPASS gray=1111 -> bin=1010\n=== GRAY2BIN ALL 16 CASES PASS ===\ntb/tb_gray2bin.v:41: $finish called at 160000 (1ps)\n",
+      "repo": "meg-chang/asynchronous-fifo",
+      "revision": "934d5573c31c377f009977d23aae80c459a3519f",
+      "simulation": "passed",
+      "tb": "tb/tb_gray2bin.v"
+    },
+    "07dc51c0a030f54b": {
+      "compile": "not_run",
+      "files_matched": 19,
+      "reason": "External dependency or file access",
+      "repo": "bmartini/cnn-coprocessor",
+      "revision": "fd6c5f90c2ae5882a803068164dec9c0a9424a61",
+      "simulation": "not_run",
+      "tb": "hdl/group_mac_tb.v"
+    },
+    "0a563853e4958348": {
+      "compile": "not_run",
+      "files_matched": 19,
+      "reason": "External dependency or file access",
+      "repo": "bmartini/cnn-coprocessor",
+      "revision": "fd6c5f90c2ae5882a803068164dec9c0a9424a61",
+      "simulation": "not_run",
+      "tb": "hdl/fifo_simple_tb.v"
+    },
+    "11dea409d8e9d432": {
+      "compile": "passed",
+      "files_matched": 8,
+      "reason": "No explicit self-check success criterion",
+      "repo": "viktor-prutyanov/drec-fpga-intro",
+      "revision": "47177d14f062524c953dbc61cd96d7a47578d748",
+      "simulation": "not_run",
+      "tb": "examples/2019/07_uart/testbench.v"
+    },
+    "19682f489fa580c4": {
+      "compile": "passed",
+      "files_matched": 2,
+      "reason": "No explicit self-check success criterion",
+      "repo": "YuseiIto/rpn-uart-verilog",
+      "revision": "806aa34c72a0fee45797ebeb8f4382b845b1dc20",
+      "simulation": "not_run",
+      "tb": "digits_to_byte/digits_to_byte_test.v"
+    },
+    "1f0762cfdec01b15": {
+      "compile": "passed",
+      "files_matched": 2,
+      "reason": "No explicit self-check success criterion",
+      "repo": "YuseiIto/rpn-uart-verilog",
+      "revision": "806aa34c72a0fee45797ebeb8f4382b845b1dc20",
+      "simulation": "not_run",
+      "tb": "parse_ascii/parse_ascii_test.v"
+    },
+    "27210d71ebd12e2e": {
+      "compile": "passed",
+      "files_matched": 5,
+      "log": " case 3:overflow write must be blocked ---\nPASS t=287000 act=1\n--- case 4:read back and compare ---\nPASS t=371000 data=0\nPASS t=385000 data=1\nPASS t=399000 data=2\nPASS t=413000 data=3\nPASS t=427000 data=4\nPASS t=441000 data=5\nPASS t=455000 data=6\nPASS t=469000 data=7\nPASS t=483000 data=8\nPASS t=497000 data=9\nPASS t=511000 data=a\nPASS t=525000 data=b\nPASS t=539000 data=c\nPASS t=553000 data=d\nPASS t=567000 data=e\nPASS t=581000 data=f\n--- case 5:empty flag after reading all ---\nPASS t=651000 act=1\n--- case 6:small burst ---\nPASS t=749000 data=f1\nPASS t=763000 data=f2\nPASS t=764000 act=0\nPASS t=764000 act=0\n=== SAYNC FIFO ALL CASES PASS ===\ntb/tb_async_fifo.v:157: $finish called at 764000 (1ps)\n",
+      "repo": "meg-chang/asynchronous-fifo",
+      "revision": "934d5573c31c377f009977d23aae80c459a3519f",
+      "simulation": "passed",
+      "tb": "tb/tb_async_fifo.v"
+    },
+    "2aace257d18666a2": {
+      "compile": "passed",
+      "files_matched": 13,
+      "reason": "No explicit self-check success criterion",
+      "repo": "Arihant-A/IEEE_754_FLOATING_POINT_UNIT_COMPLETE",
+      "revision": "5fd37c8ee1e5a7c9cadc836233d34c42a6cc6413",
+      "simulation": "not_run",
+      "tb": "tb/tb_divide.v"
+    },
+    "3c0ace9652662861": {
+      "compile": "passed",
+      "files_matched": 17,
+      "reason": "No explicit self-check success criterion",
+      "repo": "wen-ethan/serial-vga-display",
+      "revision": "1c84aefe93236760607ef0c15199e2ad78fe850f",
+      "simulation": "not_run",
+      "tb": "sim/tb_UART_Loopback.v"
+    },
+    "43e0683832c91209": {
+      "compile": "passed",
+      "files_matched": 17,
+      "log": "  t=0 ns : 1. a byte written is the byte read back\n  t=101 ns : 2. data arrives exactly one clock after the address\n  t=261 ns : 3. all 16 cells hold distinct values, no aliasing\n  t=2181 ns : 4. a write with the enable low changes nothing\n  t=2301 ns : 5. writing one cell while reading another, same cycle\n  t=2421 ns : 6. reading the cell being written returns the old byte\nPASS - all checks OK\nsim/tb_Char_RAM.v:188: $finish called at 270000 (10ps)\n",
+      "repo": "wen-ethan/serial-vga-display",
+      "revision": "1c84aefe93236760607ef0c15199e2ad78fe850f",
+      "simulation": "passed",
+      "tb": "sim/tb_Char_RAM.v"
+    },
+    "440f20177d087c24": {
+      "compile": "passed",
+      "files_matched": 17,
+      "log": "VCD info: dumpfile dump.vcd opened for output.\n  t=380 ns : 1. one character\n  t=88060 ns : 2. a short string\n  t=351100 ns : 3. wrap at last column\n  t=438780 ns : 4. FF clear screen\n  t=964860 ns : 5. LF\n  t=1316460 ns : 5b. LF wraps at last row\n  t=1843420 ns : 6. CR\n  t=2282700 ns : 7. CR LF\n  t=2809660 ns : 8. ESC positioning\n  t=3248940 ns : 9. ESC out of range clamps\n  t=3775900 ns : 10. meaningless bytes ignored\n  t=4215180 ns : 11. ESC eats two bytes\n  t=4654460 ns : 12. byte dropped during CLEAR\nPASS - all checks OK\nsim/tb_Command_Parser.v:403: $finish called at 492034000 (10ps)\n",
+      "repo": "wen-ethan/serial-vga-display",
+      "revision": "1c84aefe93236760607ef0c15199e2ad78fe850f",
+      "simulation": "passed",
+      "tb": "sim/tb_Command_Parser.v"
+    },
+    "462fe6aaad430c70": {
+      "compile": "passed",
+      "files_matched": 13,
+      "reason": "No explicit self-check success criterion",
+      "repo": "Arihant-A/IEEE_754_FLOATING_POINT_UNIT_COMPLETE",
+      "revision": "5fd37c8ee1e5a7c9cadc836233d34c42a6cc6413",
+      "simulation": "not_run",
+      "tb": "tb/tb_Substract.v"
+    },
+    "5245e2a87ee69887": {
+      "compile": "passed",
+      "files_matched": 8,
+      "reason": "No explicit self-check success criterion",
+      "repo": "viktor-prutyanov/drec-fpga-intro",
+      "revision": "47177d14f062524c953dbc61cd96d7a47578d748",
+      "simulation": "not_run",
+      "tb": "examples/2025/03_bin_display/ctrl_74hc595_tb.v"
+    },
+    "5be8f52e7d01629f": {
+      "compile": "passed",
+      "files_matched": 2,
+      "reason": "No explicit self-check success criterion",
+      "repo": "YuseiIto/rpn-uart-verilog",
+      "revision": "806aa34c72a0fee45797ebeb8f4382b845b1dc20",
+      "simulation": "not_run",
+      "tb": "ring_buffer/ring_buffer_test.v"
+    },
+    "5cbd1786756829f5": {
+      "compile": "passed",
+      "files_matched": 2,
+      "reason": "No explicit self-check success criterion",
+      "repo": "YuseiIto/rpn-uart-verilog",
+      "revision": "806aa34c72a0fee45797ebeb8f4382b845b1dc20",
+      "simulation": "not_run",
+      "tb": "byte_to_digits/byte_to_digits_test.v"
+    },
+    "62da55994f337c4b": {
+      "compile": "passed",
+      "files_matched": 17,
+      "log": "..\n    ..................................########......\n    ..................................####..##......\n    ..................................####..##......\n    ..................................####..........\n    ..................................####..........\n    ................................########........\n    ................................########........\n    ................................................\n    ................................................\n  t=870140 ns : 5. a byte with no meaning changes nothing\n  t=1089500 ns : 6. CR returns to column 0, and writing there overwrites\nPASS - all checks OK\nsim/tb_Serial_Display_Top.v:329: $finish called at 131646000 (10ps)\n",
+      "repo": "wen-ethan/serial-vga-display",
+      "revision": "1c84aefe93236760607ef0c15199e2ad78fe850f",
+      "simulation": "passed",
+      "tb": "sim/tb_Serial_Display_Top.v"
+    },
+    "671bd352c85398f8": {
+      "compile": "passed",
+      "files_matched": 13,
+      "reason": "No explicit self-check success criterion",
+      "repo": "Arihant-A/IEEE_754_FLOATING_POINT_UNIT_COMPLETE",
+      "revision": "5fd37c8ee1e5a7c9cadc836233d34c42a6cc6413",
+      "simulation": "not_run",
+      "tb": "tb/tb_Addition.v"
+    },
+    "67e6aa8d8f617ad8": {
+      "compile": "passed",
+      "files_matched": 7,
+      "reason": "No explicit self-check success criterion",
+      "repo": "viktor-prutyanov/drec-fpga-intro",
+      "revision": "47177d14f062524c953dbc61cd96d7a47578d748",
+      "simulation": "not_run",
+      "tb": "examples/2019/10_lfsr/testbench.v"
+    },
+    "69878851c204dbc6": {
+      "compile": "not_run",
+      "files_matched": 19,
+      "reason": "External dependency or file access",
+      "repo": "bmartini/cnn-coprocessor",
+      "revision": "fd6c5f90c2ae5882a803068164dec9c0a9424a61",
+      "simulation": "not_run",
+      "tb": "hdl/group_add_tb.v"
+    },
+    "69db0e796b499b3b": {
+      "compile": "not_run",
+      "files_matched": 19,
+      "reason": "External dependency or file access",
+      "repo": "bmartini/cnn-coprocessor",
+      "revision": "fd6c5f90c2ae5882a803068164dec9c0a9424a61",
+      "simulation": "not_run",
+      "tb": "hdl/image_tb.v"
+    },
+    "80b663e0661766b8": {
+      "compile": "passed",
+      "files_matched": 17,
+      "log": "....................\n    ..................####..........................\n    ..................####..........................\n    ..................####......##..................\n    ..................####......##..................\n    ..................####....####..................\n    ..................####....####..................\n    ................##############..................\n    ................##############..................\n    ################................################\n    ################................################\n  t=1228780 ns : identical \u2014 the generator holds no frame state\nPASS - all checks OK\nsim/tb_Char_Generator.v:395: $finish called at 143358000 (10ps)\n",
+      "repo": "wen-ethan/serial-vga-display",
+      "revision": "1c84aefe93236760607ef0c15199e2ad78fe850f",
+      "simulation": "passed",
+      "tb": "sim/tb_Char_Generator.v"
+    },
+    "83301b79ad50b7ef": {
+      "compile": "passed",
+      "files_matched": 17,
+      "log": "SHOW_GLYPH for char F (0x46)\n#######.\n.##...#.\n.##.#...\n.####...\n.##.#...\n.##.....\n####....\n........\nSHOW_GLYPH for char L (0x4c)\n####....\n.##.....\n.##.....\n.##.....\n.##...#.\n.##..##.\n#######.\n........\nSHOW_GLYPH for char p (0x70)\n........\n........\n##.###..\n.##..##.\n.##..##.\n.#####..\n.##.....\n####....\nSHOW_GLYPH for char   (0x20)\n........\n........\n........\n........\n........\n........\n........\n........\nPASS - all checks OK\nsim/tb_Font_ROM.v:80: $finish called at 170100 (10ps)\n",
+      "repo": "wen-ethan/serial-vga-display",
+      "revision": "1c84aefe93236760607ef0c15199e2ad78fe850f",
+      "simulation": "passed",
+      "tb": "sim/tb_Font_ROM.v"
+    },
+    "860158cdb97303e1": {
+      "compile": "failed",
+      "files_matched": 5,
+      "reason": "tb/tb_sync_two_stage.v:33: syntax error\ntb/tb_sync_two_stage.v:33: error: Malformed statement\ntb/tb_sync_two_stage.v:34: syntax error\ntb/tb_sync_two_stage.v:34: error: Malformed statement\ntb/tb_sync_two_stage.v:37: syntax error\ntb/tb_sync_two_stage.v:37: error: Malformed statement\ntb/tb_sync_two_stage.v:38: syntax error\ntb/tb_sync_two_stage.v:38: error: Malformed statement\ntb/tb_sync_two_stage.v:45: syntax error\ntb/tb_sync_two_stage.v:45: error: Invalid module item.\ntb/tb_sync_two_stage.v:47: syntax error\ntb/tb_sync_two_stage.v:49: error: Invalid module item.\ntb/tb_sync_two_stage.v:50: syntax error\ntb/tb_sync_two_stage.v:50: error: Invalid mo",
+      "repo": "meg-chang/asynchronous-fifo",
+      "revision": "934d5573c31c377f009977d23aae80c459a3519f",
+      "simulation": "not_run",
+      "tb": "tb/tb_sync_two_stage.v"
+    },
+    "94ba45e08ed78e8c": {
+      "compile": "passed",
+      "files_matched": 13,
+      "reason": "No explicit self-check success criterion",
+      "repo": "Arihant-A/IEEE_754_FLOATING_POINT_UNIT_COMPLETE",
+      "revision": "5fd37c8ee1e5a7c9cadc836233d34c42a6cc6413",
+      "simulation": "not_run",
+      "tb": "tb/tb_Exception_testing.v"
+    },
+    "a0c7e8755a63de4b": {
+      "compile": "not_run",
+      "files_matched": 19,
+      "reason": "External dependency or file access",
+      "repo": "bmartini/cnn-coprocessor",
+      "revision": "fd6c5f90c2ae5882a803068164dec9c0a9424a61",
+      "simulation": "not_run",
+      "tb": "hdl/bias_add_tb.v"
+    },
+    "ac71cf1d9dd0020a": {
+      "compile": "passed",
+      "files_matched": 6,
+      "reason": "No explicit self-check success criterion",
+      "repo": "viktor-prutyanov/drec-fpga-intro",
+      "revision": "47177d14f062524c953dbc61cd96d7a47578d748",
+      "simulation": "not_run",
+      "tb": "examples/2025/02_cnt/counter10_tb.v"
+    },
+    "b82fff640c2cfb4b": {
+      "compile": "passed",
+      "files_matched": 17,
+      "reason": "No explicit self-check success criterion",
+      "repo": "wen-ethan/serial-vga-display",
+      "revision": "1c84aefe93236760607ef0c15199e2ad78fe850f",
+      "simulation": "not_run",
+      "tb": "sim/tb_VGA_Test_Patterns.v"
+    },
+    "bb68ae68fff49a0e": {
+      "compile": "passed",
+      "files_matched": 13,
+      "reason": "No explicit self-check success criterion",
+      "repo": "Arihant-A/IEEE_754_FLOATING_POINT_UNIT_COMPLETE",
+      "revision": "5fd37c8ee1e5a7c9cadc836233d34c42a6cc6413",
+      "simulation": "not_run",
+      "tb": "tb/Wallace_24x24_tb.v"
+    },
+    "bc43f12a391b3ac4": {
+      "compile": "not_run",
+      "files_matched": 19,
+      "reason": "External dependency or file access",
+      "repo": "bmartini/cnn-coprocessor",
+      "revision": "fd6c5f90c2ae5882a803068164dec9c0a9424a61",
+      "simulation": "not_run",
+      "tb": "hdl/image_write_tb.v"
+    },
+    "cf8a32116295c728": {
+      "compile": "not_run",
+      "files_matched": 19,
+      "reason": "External dependency or file access",
+      "repo": "bmartini/cnn-coprocessor",
+      "revision": "fd6c5f90c2ae5882a803068164dec9c0a9424a61",
+      "simulation": "not_run",
+      "tb": "hdl/image_read_tb.v"
+    },
+    "d32e392bfe2148f7": {
+      "compile": "passed",
+      "files_matched": 5,
+      "log": "VCD info: dumpfile wave.vcd opened for output.\nPASS bin= 0 0000 -> gray 0000\nPASS bin= 1 0001 -> gray 0001\nPASS bin= 2 0010 -> gray 0011\nPASS bin= 3 0011 -> gray 0010\nPASS bin= 4 0100 -> gray 0110\nPASS bin= 5 0101 -> gray 0111\nPASS bin= 6 0110 -> gray 0101\nPASS bin= 7 0111 -> gray 0100\nPASS bin= 8 1000 -> gray 1100\nPASS bin= 9 1001 -> gray 1101\nPASS bin=10 1010 -> gray 1111\nPASS bin=11 1011 -> gray 1110\nPASS bin=12 1100 -> gray 1010\nPASS bin=13 1101 -> gray 1011\nPASS bin=14 1110 -> gray 1001\nPASS bin=15 1111 -> gray 1000\n=== ALL 16 CASES PASS ===\ntb/tb_bin2gray.v:42: $finish called at 160000 (1ps)\n",
+      "repo": "meg-chang/asynchronous-fifo",
+      "revision": "934d5573c31c377f009977d23aae80c459a3519f",
+      "simulation": "passed",
+      "tb": "tb/tb_bin2gray.v"
+    },
+    "d68c369b77693c39": {
+      "compile": "passed",
+      "files_matched": 6,
+      "reason": "No explicit self-check success criterion",
+      "repo": "viktor-prutyanov/drec-fpga-intro",
+      "revision": "47177d14f062524c953dbc61cd96d7a47578d748",
+      "simulation": "not_run",
+      "tb": "examples/2025/02_clkdiv/clkdiv_tb.v"
+    },
+    "d78f3f5aca6c511b": {
+      "compile": "not_run",
+      "files_matched": 19,
+      "reason": "External dependency or file access",
+      "repo": "bmartini/cnn-coprocessor",
+      "revision": "fd6c5f90c2ae5882a803068164dec9c0a9424a61",
+      "simulation": "not_run",
+      "tb": "hdl/image_mem_tb.v"
+    },
+    "e1cf021618648916": {
+      "compile": "passed",
+      "files_matched": 2,
+      "reason": "No explicit self-check success criterion",
+      "repo": "YuseiIto/rpn-uart-verilog",
+      "revision": "806aa34c72a0fee45797ebeb8f4382b845b1dc20",
+      "simulation": "not_run",
+      "tb": "alu/alu_test.v"
+    },
+    "ef36f89f1535a0e9": {
+      "compile": "passed",
+      "files_matched": 7,
+      "reason": "No explicit self-check success criterion",
+      "repo": "viktor-prutyanov/drec-fpga-intro",
+      "revision": "47177d14f062524c953dbc61cd96d7a47578d748",
+      "simulation": "not_run",
+      "tb": "examples/2025/00_inv/invN_tb.v"
+    },
+    "f1b6cace3f3971a4": {
+      "compile": "passed",
+      "files_matched": 13,
+      "reason": "No explicit self-check success criterion",
+      "repo": "Arihant-A/IEEE_754_FLOATING_POINT_UNIT_COMPLETE",
+      "revision": "5fd37c8ee1e5a7c9cadc836233d34c42a6cc6413",
+      "simulation": "not_run",
+      "tb": "tb/tb_CLA_32bit.v"
+    },
+    "f4e6d659d8186953": {
+      "compile": "passed",
+      "files_matched": 13,
+      "reason": "No explicit self-check success criterion",
+      "repo": "Arihant-A/IEEE_754_FLOATING_POINT_UNIT_COMPLETE",
+      "revision": "5fd37c8ee1e5a7c9cadc836233d34c42a6cc6413",
+      "simulation": "not_run",
+      "tb": "tb/tb_Multiplication_Wallace.v"
+    },
+    "f52913ec22a4172f": {
+      "compile": "passed",
+      "files_matched": 7,
+      "reason": "No explicit self-check success criterion",
+      "repo": "viktor-prutyanov/drec-fpga-intro",
+      "revision": "47177d14f062524c953dbc61cd96d7a47578d748",
+      "simulation": "not_run",
+      "tb": "examples/2019/02_dff/testbench.v"
+    }
+  },
+  "row_counts": {
+    "pretrain": 51,
+    "sft": 8
+  },
+  "simulation": {
+    "not_run": 31,
+    "passed": 8
+  },
+  "source_holds": {},
+  "waveform_index_revision": "41e578163f846962a95ba315a32b19fd886e0309"
+}
