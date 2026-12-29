@@ -1,0 +1,110 @@
+name: Sync dataset hubs
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/sync-dataset.yml'
+      - 'configs/upstream-rtl.json'
+      - 'data/commercial/**'
+      - 'data/upstream/**'
+      - 'src/build.py'
+      - 'src/upstream.py'
+      - 'validation/spi_slave_mode0.sv'
+  workflow_dispatch:
+    inputs:
+      destination:
+        description: Destination to sync from main
+        type: choice
+        options: [all, huggingface, modelscope]
+        default: all
+
+permissions:
+  contents: read
+
+concurrency:
+  group: dataset-hub-sync
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main' && github.repository == 'JUNNYOfficial/New-Mode-IC'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - hub: huggingface
+            package: huggingface-hub==2.8.0
+          - hub: modelscope
+            package: modelscope-hub==0.7.3
+    name: Sync ${{ matrix.hub }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Check release package
+        run: python -m src.upstream --check
+      - name: Install Hub SDK
+        if: github.event_name == 'push' || inputs.destination == 'all' || inputs.destination == matrix.hub
+        env:
+          HUB_PACKAGE: ${{ matrix.package }}
+        run: python -m pip install "$HUB_PACKAGE"
+      - name: Upload to Hugging Face
+        if: matrix.hub == 'huggingface' && (github.event_name == 'push' || inputs.destination == 'all' || inputs.destination == 'huggingface')
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_DATASET_REPO_ID: ${{ vars.HF_DATASET_REPO_ID || 'AperLumen/New-Mode-IC' }}
+        run: |
+          python - <<'PY'
+          import os
+          import subprocess
+
+          from huggingface_hub import HfApi
+
+          if not os.environ["HF_TOKEN"]:
+              raise SystemExit("Set the HF_TOKEN repository secret to a Hugging Face write token.")
+          api = HfApi(token=os.environ["HF_TOKEN"])
+          repo_id = os.environ["HF_DATASET_REPO_ID"]
+          sha = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
+          if not api.repo_exists(repo_id, repo_type="dataset"):
+              api.create_repo(repo_id, repo_type="dataset", private=True, exist_ok=True)
+          commit = api.upload_folder(
+              repo_id=repo_id,
+              repo_type="dataset",
+              folder_path="data/commercial",
+              commit_message=f"Sync from GitHub {sha}",
+          )
+          print(f"Hugging Face {repo_id}: {commit.commit_url}")
+          PY
+      - name: Upload to ModelScope
+        if: matrix.hub == 'modelscope' && (github.event_name == 'push' || inputs.destination == 'all' || inputs.destination == 'modelscope')
+        env:
+          MODELSCOPE_TOKEN: ${{ secrets.MODELSCOPE_TOKEN }}
+          MODELSCOPE_DATASET_REPO_ID: ${{ vars.MODELSCOPE_DATASET_REPO_ID || 'junnyqi/New-Mode-IC' }}
+        run: |
+          python - <<'PY'
+          import os
+          import subprocess
+
+          from modelscope_hub import HubApi
+
+          if not os.environ["MODELSCOPE_TOKEN"]:
+              raise SystemExit("Set the MODELSCOPE_TOKEN repository secret to a ModelScope write token.")
+          api = HubApi(endpoint="https://www.modelscope.cn", token=os.environ["MODELSCOPE_TOKEN"])
+          repo_id = os.environ["MODELSCOPE_DATASET_REPO_ID"]
+          sha = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
+          if not api.repo_exists(repo_id, "dataset"):
+              api.create_repo(repo_id, "dataset", visibility="private")
+          api.upload_folder(
+              repo_id, "dataset", "data/commercial",
+              commit_message=f"Sync from GitHub {sha}",
+              use_cache=False,
+          )
+          print(f"ModelScope: https://www.modelscope.cn/datasets/{repo_id}")
+          PY
