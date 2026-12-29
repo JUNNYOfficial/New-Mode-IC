@@ -10,3 +10,10 @@
 | UCI SECOM | 从作者发布入口下载原包，确认产线测量和 CC BY 4.0。去除时间戳，按时间顺序切分，形成 [独立实测训练与评测包](../../data/real-deidentified/secom/README.md)。 |
 
 下一批按审核线索优先核对 Analog SKY130 的三组源网表映射和剩余 OpenRTL 仿真仓库。对非商用、文件缺失、权限或工具阻塞分别记账。
+
+## 下一轮核对
+
+| 来源 | 处置 |
+| --- | --- |
+| OpenRTL 回源第二轮 | 4 个固定上游仓库。24 个样本包编译通过，ACIA 的 8 个自检测试台复跑通过。导出 [33 条预训练、8 条 SFT](../../data/training/openrtl-round-2/README.md)。 |
+| AnalogGym SKY130 | 核对第二轮清理后的 340 条 AnalogGym 训练记录。13 个放大器家族的 260 条与固定上游网表连通关系匹配，导出两种训练格式。80 条待匹配。指标来自发布者 ngspice 仿真，见 [AnalogGym 子集](../../data/training/analoggym-sky130/README.md)。 |

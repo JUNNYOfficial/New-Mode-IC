@@ -70,6 +70,22 @@
       "scope": "original FIFO example",
       "path": "training/helioslm-fifo",
       "real_measurement": false
+    },
+    {
+      "dataset": "OpenRTL round 2",
+      "design_origin": "public_rtl_design",
+      "observation_origin": "digital_simulation",
+      "scope": "8 independently replayed ACIA testbenches; compiled RTL corpus",
+      "path": "training/openrtl-round-2",
+      "real_measurement": false
+    },
+    {
+      "dataset": "AnalogGym amplifier subcorpus",
+      "design_origin": "public_circuit_transformed",
+      "observation_origin": "spice_simulation",
+      "scope": "260 train-only simulated rows with source connectivity verified",
+      "path": "training/analoggym-sky130",
+      "real_measurement": false
     }
   ],
   "other_materials": [

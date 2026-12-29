@@ -1,0 +1,16 @@
+{
+  "check": "exact device names, component types, and ordered pin nets after ground/supply aliases",
+  "counts": {
+    "exported": 260,
+    "held_unmatched_family": 80,
+    "reviewed": 340
+  },
+  "curve_families": 13,
+  "hub_revision": "faff4be8a3e231a1ad052a71df41290aee9ae527",
+  "metrics": "upstream simulation targets, no local ngspice or parameter-equivalence replay",
+  "output_sha256": {
+    "pretrain.jsonl.gz": "e5e9696a1082d81db9ca3e109b5ee2914522b91e53ed7f7b52436ddf6723ff30",
+    "sft.jsonl.gz": "6fe5ffa7ea55ffa6cab904720e86a918fae5aefee940349ce384d261bbd2cf8a"
+  },
+  "source_revision": "0a9d1390ade361e2b4a2d33181e22367edbb8afc"
+}
