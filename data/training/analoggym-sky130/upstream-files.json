@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Alfio_RAFFC_Pin_3",
+    "path": "AnalogGym/Amplifier/spice_netlist/Alfio_RAFFC_Pin_3",
+    "sha": "906d6bc7012892c4e0efdceb18523f6f762a6e6a"
+  },
+  {
+    "name": "Fan_SMC_Pin_3",
+    "path": "AnalogGym/Amplifier/spice_netlist/Fan_SMC_Pin_3",
+    "sha": "8264d072e287187372785ec2cd7ae9a3447606f6"
+  },
+  {
+    "name": "HoiLee_AFFC_Pin_3",
+    "path": "AnalogGym/Amplifier/spice_netlist/HoiLee_AFFC_Pin_3",
+    "sha": "992d83a0b8fedf0602e1b345cfd47692ce7c6ea6"
+  },
+  {
+    "name": "Leung_DFCFC1_Pin_3",
+    "path": "AnalogGym/Amplifier/spice_netlist/Leung_DFCFC1_Pin_3",
+    "sha": "502da30c3bf64418cde4cc65622d8f8ad2a5b320"
+  },
+  {
+    "name": "Leung_NMCF_Pin_3",
+    "path": "AnalogGym/Amplifier/spice_netlist/Leung_NMCF_Pin_3",
+    "sha": "e6973742598ada51a840ca69118476efb1f9abd1"
+  },
+  {
+    "name": "Leung_NMCNR_Pin_3",
+    "path": "AnalogGym/Amplifier/spice_netlist/Leung_NMCNR_Pin_3",
+    "sha": "647fff749f95bb7e4403bc4ded3d997b3dc02e4e"
+  },
+  {
+    "name": "Peng_ACBC_Pin_3",
+    "path": "AnalogGym/Amplifier/spice_netlist/Peng_ACBC_Pin_3",
+    "sha": "cc97f503b3e3e2490a855e4923a8a34a46038507"
+  },
+  {
+    "name": "Peng_IAC_Pin_3",
+    "path": "AnalogGym/Amplifier/spice_netlist/Peng_IAC_Pin_3",
+    "sha": "7d60f38a65d94bae31992eef629c470c9eadbb95"
+  },
+  {
+    "name": "Qu2017_AZC_Pin_3",
+    "path": "AnalogGym/Amplifier/spice_netlist/Qu2017_AZC_Pin_3",
+    "sha": "01d2e6a3f79561fe995d4276dcea3f836474e20f"
+  },
+  {
+    "name": "Ramos_PFC_Pin_3",
+    "path": "AnalogGym/Amplifier/spice_netlist/Ramos_PFC_Pin_3",
+    "sha": "eac2ac90017196159b9c51d75b918b96c5978e57"
+  },
+  {
+    "name": "Sau_CFCC_Pin_3",
+    "path": "AnalogGym/Amplifier/spice_netlist/Sau_CFCC_Pin_3",
+    "sha": "1d70bb4356b9d2f84e0ab5821f4434557cd5905c"
+  },
+  {
+    "name": "Song_DACFC_Pin_3",
+    "path": "AnalogGym/Amplifier/spice_netlist/Song_DACFC_Pin_3",
+    "sha": "54746ec431b420c952cc3a60301fac713d46c33a"
+  },
+  {
+    "name": "Yan_AZ_Pin_3",
+    "path": "AnalogGym/Amplifier/spice_netlist/Yan_AZ_Pin_3",
+    "sha": "2599a94de874854f104bd633f3f3fa914abbb032"
+  },
+  {
+    "name": "LICENSE",
+    "path": "LICENSE",
+    "sha": "6725437ed4d4222cec684ebcf759231f90199693"
+  }
+]

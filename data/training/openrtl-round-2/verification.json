@@ -1,0 +1,301 @@
+{
+  "compile": {
+    "not_run": 7,
+    "passed": 24
+  },
+  "output_sha256": {
+    "pretrain.jsonl": "b672e2c27e6362bc2b39c64f7b189336ea31acda789390f04d340590799d095f",
+    "sft.jsonl": "ff85a7fbf6f93077d5f8238b3bc50c2cc00b976079e0848f4f68ca82bb62f5d9"
+  },
+  "results": {
+    "034407443208f6fb": {
+      "compile": "passed",
+      "files_matched": 7,
+      "log": "VCD info: dumpfile build/acia6551_sbr_tb.vcd opened for output.\nSBR-mode loopback (CONTROL[3:0] drives the engine baud):\n  ok:   SBR=f  byte 0x5a round-trip\n  ok:   SBR=e  byte 0x3c round-trip\n  ok:   SBR=d  byte 0xa5 round-trip\nPASS: SBR-mode baud integration\ntb/acia6551_sbr_tb.v:85: $finish called at 108165000 (1ps)\n",
+      "repo": "crmaykish/verilog-65c51",
+      "revision": "bb36b6f1f144cd70950211482715f28cd074f33d",
+      "simulation": "passed",
+      "tb": "tb/acia6551_sbr_tb.v"
+    },
+    "18e794c95d0daaa0": {
+      "compile": "passed",
+      "files_matched": 17,
+      "reason": "No explicit self-check success criterion",
+      "repo": "lauchinyuan/Booth4_wallace_MULT16_16",
+      "revision": "6d453ff44567ee35a52a1fb390469ff402a7deb2",
+      "simulation": "not_run",
+      "tb": "testbench/tb_compressor_4_2.v"
+    },
+    "2006c23cb1895ab1": {
+      "compile": "passed",
+      "files_matched": 17,
+      "reason": "No explicit self-check success criterion",
+      "repo": "lauchinyuan/Booth4_wallace_MULT16_16",
+      "revision": "6d453ff44567ee35a52a1fb390469ff402a7deb2",
+      "simulation": "not_run",
+      "tb": "testbench/tb_adder_32.v"
+    },
+    "21385c919a430a41": {
+      "compile": "passed",
+      "files_matched": 6,
+      "reason": "No explicit self-check success criterion",
+      "repo": "asj108/verilog-digital-design-basics",
+      "revision": "862b6218380393f4eda0ec0b2b116e40623d5852",
+      "simulation": "not_run",
+      "tb": "02-multiplexers/tb_mux4x1.v"
+    },
+    "246425586f26ea77": {
+      "compile": "not_run",
+      "files_matched": 15,
+      "reason": "External dependency or file access",
+      "repo": "s-bear/verilog-basics",
+      "revision": "cefc07d3bf2ce3878691c97f9a8e7f765d102ee1",
+      "simulation": "not_run",
+      "tb": "tests/test_exp_golomb.v"
+    },
+    "2bf7b43b658ab0f3": {
+      "compile": "passed",
+      "files_matched": 17,
+      "reason": "No explicit self-check success criterion",
+      "repo": "lauchinyuan/Booth4_wallace_MULT16_16",
+      "revision": "6d453ff44567ee35a52a1fb390469ff402a7deb2",
+      "simulation": "not_run",
+      "tb": "testbench/tb_in_0_1_compressor_4_2.v"
+    },
+    "2d133313f7b8e654": {
+      "compile": "passed",
+      "files_matched": 2,
+      "reason": "No explicit self-check success criterion",
+      "repo": "asj108/verilog-digital-design-basics",
+      "revision": "862b6218380393f4eda0ec0b2b116e40623d5852",
+      "simulation": "not_run",
+      "tb": "05-decoders/tb_decoder_3to8.v"
+    },
+    "3be78b17e82bd7a0": {
+      "compile": "passed",
+      "files_matched": 2,
+      "reason": "No explicit self-check success criterion",
+      "repo": "asj108/verilog-digital-design-basics",
+      "revision": "862b6218380393f4eda0ec0b2b116e40623d5852",
+      "simulation": "not_run",
+      "tb": "05-decoders/tb_decoder_2to4.v"
+    },
+    "4494d140293af895": {
+      "compile": "passed",
+      "files_matched": 2,
+      "reason": "No explicit self-check success criterion",
+      "repo": "asj108/verilog-digital-design-basics",
+      "revision": "862b6218380393f4eda0ec0b2b116e40623d5852",
+      "simulation": "not_run",
+      "tb": "07-magnitude-comparator/tb_magnitude_comparator_2bit.v"
+    },
+    "4a2688974d856785": {
+      "compile": "not_run",
+      "files_matched": 15,
+      "reason": "External dependency or file access",
+      "repo": "s-bear/verilog-basics",
+      "revision": "cefc07d3bf2ce3878691c97f9a8e7f765d102ee1",
+      "simulation": "not_run",
+      "tb": "tests/test_uart.v"
+    },
+    "5396921280cfd6af": {
+      "compile": "not_run",
+      "files_matched": 15,
+      "reason": "External dependency or file access",
+      "repo": "s-bear/verilog-basics",
+      "revision": "cefc07d3bf2ce3878691c97f9a8e7f765d102ee1",
+      "simulation": "not_run",
+      "tb": "tests/test_uart_half_duplex.v"
+    },
+    "61a8cb5ad55513b1": {
+      "compile": "passed",
+      "files_matched": 7,
+      "log": "VCD info: dumpfile build/acia6551_cmd_tb.vcd opened for output.\nTIC -> /RTS, DTR -> /DTR decode:\n  ok:   TIC=00 -> RTS deasserted (high)\n  ok:   DTR=1 -> /DTR asserted (low)\n  ok:   TIC=01 -> RTS asserted (low)\n  ok:   TIC=10 -> RTS asserted (low)\n  ok:   TIC=11 -> RTS asserted (low)\n  ok:   DTR=0 -> /DTR deasserted (high)\nReceiver runs regardless of DTR (W65C51N):\n  ok:   DTR=0 -> RX byte still received (RDRF set)\n  ok:   DTR=1 -> RX byte received (RDRF set)\n  ok:   DTR=1 -> RX data == 0x41\nPASS: command/control decode (Phase 1)\ntb/acia6551_cmd_tb.v:125: $finish called at 6775000 (1ps)\n",
+      "repo": "crmaykish/verilog-65c51",
+      "revision": "bb36b6f1f144cd70950211482715f28cd074f33d",
+      "simulation": "passed",
+      "tb": "tb/acia6551_cmd_tb.v"
+    },
+    "6ae6944b3b6a8992": {
+      "compile": "passed",
+      "files_matched": 17,
+      "reason": "No explicit self-check success criterion",
+      "repo": "lauchinyuan/Booth4_wallace_MULT16_16",
+      "revision": "6d453ff44567ee35a52a1fb390469ff402a7deb2",
+      "simulation": "not_run",
+      "tb": "testbench/tb_booth2_pp_decoder_pp1.v"
+    },
+    "70322e06b6dadda6": {
+      "compile": "passed",
+      "files_matched": 7,
+      "log": "VCD info: dumpfile build/acia6551_reset_tb.vcd opened for output.\nhardware reset:\n  ok:   COMMAND = 0x00\n  ok:   CONTROL = 0x00\n  ok:   STATUS = 0x70\nprogrammed reset (command/control):\n  ok:   COMMAND after PR = 0xe0\n  ok:   CONTROL after PR = 0x9e\nprogrammed reset (status flags):\n  ok:   RDRF before PR = 1\n  ok:   OVRN before PR = 1\n  ok:   OVRN after PR (cleared) = 0\n  ok:   RDRF after PR (preserved) = 1\n  ok:   TDRE after PR (preserved) = 1\nhardware reset clears the rest:\n  ok:   STATUS = 0x70\nPASS: reset fidelity (Phase 4)\ntb/acia6551_reset_tb.v:135: $finish called at 7495000 (1ps)\n",
+      "repo": "crmaykish/verilog-65c51",
+      "revision": "bb36b6f1f144cd70950211482715f28cd074f33d",
+      "simulation": "passed",
+      "tb": "tb/acia6551_reset_tb.v"
+    },
+    "728f4c07e2e66b21": {
+      "compile": "passed",
+      "files_matched": 17,
+      "reason": "No explicit self-check success criterion",
+      "repo": "lauchinyuan/Booth4_wallace_MULT16_16",
+      "revision": "6d453ff44567ee35a52a1fb390469ff402a7deb2",
+      "simulation": "not_run",
+      "tb": "testbench/tb_in_1_compressor_3_2.v"
+    },
+    "79796122674823a1": {
+      "compile": "passed",
+      "files_matched": 2,
+      "reason": "No explicit self-check success criterion",
+      "repo": "asj108/verilog-digital-design-basics",
+      "revision": "862b6218380393f4eda0ec0b2b116e40623d5852",
+      "simulation": "not_run",
+      "tb": "04-subtractors/tb_subtractors.v"
+    },
+    "7e853e1e2e9fddbb": {
+      "compile": "passed",
+      "files_matched": 7,
+      "log": "xb6 -> 0x36\n  ok:   6M-1  byte 0xb6 -> 0x36\n  ok:   6M-2  byte 0xb6 -> 0x36\n  ok:   6S-1  byte 0xb6 -> 0x36\n  ok:   6S-2  byte 0xb6 -> 0x36\n  ok:   5N-1  byte 0xb6 -> 0x16\n  ok:   5N-2  byte 0xb6 -> 0x16\n  ok:   5O-1  byte 0xb6 -> 0x16\n  ok:   5O-2  byte 0xb6 -> 0x16\n  ok:   5E-1  byte 0xb6 -> 0x16\n  ok:   5E-2  byte 0xb6 -> 0x16\n  ok:   5M-1  byte 0xb6 -> 0x16\n  ok:   5M-2  byte 0xb6 -> 0x16\n  ok:   5S-1  byte 0xb6 -> 0x16\n  ok:   5S-2  byte 0xb6 -> 0x16\nparity-error injection (8-E-1, flipped parity bit):\n  ok:   bad parity -> PE set (RDRF=1, PE=1)\n  ok:   data still delivered as 0xb6\nPASS: frame formats + parity error (Phase 3)\ntb/acia6551_frame_tb.v:159: $finish called at 145205000 (1ps)\n",
+      "repo": "crmaykish/verilog-65c51",
+      "revision": "bb36b6f1f144cd70950211482715f28cd074f33d",
+      "simulation": "passed",
+      "tb": "tb/acia6551_frame_tb.v"
+    },
+    "7ecd1c3e3d35db9f": {
+      "compile": "passed",
+      "files_matched": 7,
+      "log": "VCD info: dumpfile build/acia6551_cts_tb.vcd opened for output.\nCTS deasserted (transmitter held):\n  ok:   TDRE=0 (byte waiting in the holding register)\n  ok:   TxD stayed idle -- nothing sent while CTS high\nCTS asserted (transmitter resumes):\n  ok:   held byte 0x5A transmitted + received\n  ok:   TDRE=1 again\nCTS re-gates a second byte:\n  ok:   2nd byte also held while CTS high\n  ok:   2nd byte 0x3C delivered after re-asserting CTS\nPASS: CTS flow control\ntb/acia6551_cts_tb.v:99: $finish called at 7765000 (1ps)\n",
+      "repo": "crmaykish/verilog-65c51",
+      "revision": "bb36b6f1f144cd70950211482715f28cd074f33d",
+      "simulation": "passed",
+      "tb": "tb/acia6551_cts_tb.v"
+    },
+    "7f73ae9af4eb62ac": {
+      "compile": "passed",
+      "files_matched": 6,
+      "reason": "No explicit self-check success criterion",
+      "repo": "asj108/verilog-digital-design-basics",
+      "revision": "862b6218380393f4eda0ec0b2b116e40623d5852",
+      "simulation": "not_run",
+      "tb": "02-multiplexers/tb_mux8x1.v"
+    },
+    "9dcf693365a1dc36": {
+      "compile": "passed",
+      "files_matched": 2,
+      "reason": "No explicit self-check success criterion",
+      "repo": "asj108/verilog-digital-design-basics",
+      "revision": "862b6218380393f4eda0ec0b2b116e40623d5852",
+      "simulation": "not_run",
+      "tb": "06-encoder/tb_encoder_8to3.v"
+    },
+    "a3554178e8943fbb": {
+      "compile": "not_run",
+      "files_matched": 15,
+      "reason": "External dependency or file access",
+      "repo": "s-bear/verilog-basics",
+      "revision": "cefc07d3bf2ce3878691c97f9a8e7f765d102ee1",
+      "simulation": "not_run",
+      "tb": "tests/test_fifo_sync.v"
+    },
+    "aaf8d40b062f0c2d": {
+      "compile": "passed",
+      "files_matched": 17,
+      "reason": "No explicit self-check success criterion",
+      "repo": "lauchinyuan/Booth4_wallace_MULT16_16",
+      "revision": "6d453ff44567ee35a52a1fb390469ff402a7deb2",
+      "simulation": "not_run",
+      "tb": "testbench/tb_booth2_pp_decoder.v"
+    },
+    "bd196b9fb84fdb7d": {
+      "compile": "passed",
+      "files_matched": 17,
+      "reason": "No explicit self-check success criterion",
+      "repo": "lauchinyuan/Booth4_wallace_MULT16_16",
+      "revision": "6d453ff44567ee35a52a1fb390469ff402a7deb2",
+      "simulation": "not_run",
+      "tb": "testbench/tb_inv_converter_16.v"
+    },
+    "c066902bb1194937": {
+      "compile": "not_run",
+      "files_matched": 15,
+      "reason": "External dependency or file access",
+      "repo": "s-bear/verilog-basics",
+      "revision": "cefc07d3bf2ce3878691c97f9a8e7f765d102ee1",
+      "simulation": "not_run",
+      "tb": "tests/test_lfsr.v"
+    },
+    "d0647a66b87f2bb3": {
+      "compile": "passed",
+      "files_matched": 7,
+      "log": "VCD info: dumpfile build/acia6551_pins_tb.vcd opened for output.\nidle:\n  ok:   /IRQ released (open-drain hi-Z) at idle\n  ok:   TxD idle-high\nregister access:\n  ok:   CONTROL read-back = 0x10\n  ok:   COMMAND read-back = 0x0b\n  ok:   data bus hi-Z when idle\ntransmit:\n  ok:   TxD start bit observed after DATA write\nPASS: acia6551_pins tristate bus wrapper\ntb/acia6551_pins_tb.v:116: $finish called at 2400000 (1ps)\n",
+      "repo": "crmaykish/verilog-65c51",
+      "revision": "bb36b6f1f144cd70950211482715f28cd074f33d",
+      "simulation": "passed",
+      "tb": "tb/acia6551_pins_tb.v"
+    },
+    "d451e7e2311933e7": {
+      "compile": "not_run",
+      "files_matched": 15,
+      "reason": "External dependency or file access",
+      "repo": "s-bear/verilog-basics",
+      "revision": "cefc07d3bf2ce3878691c97f9a8e7f765d102ee1",
+      "simulation": "not_run",
+      "tb": "tests/test_fifo_async.v"
+    },
+    "d65923c67b73b71b": {
+      "compile": "passed",
+      "files_matched": 7,
+      "log": "VCD info: dumpfile build/acia6551_rcs_tb.vcd opened for output.\nRCS=0 (external RxC clock supplied):\n  ok:   rxc_oe=0 (RxC is an input)\n  ok:   byte 0x5A received off the external clock\nRCS=0 (external clock stopped -> receiver halts):\n  ok:   no RDRF -- receiver depends on the external clock\nRCS=1 (internal clock, external clock still stopped):\n  ok:   rxc_oe=1 (RxC is an output)\n  ok:   byte 0x3C received on the internal clock\nPASS: RCS external receiver clock\ntb/acia6551_rcs_tb.v:99: $finish called at 126855000 (1ps)\n",
+      "repo": "crmaykish/verilog-65c51",
+      "revision": "bb36b6f1f144cd70950211482715f28cd074f33d",
+      "simulation": "passed",
+      "tb": "tb/acia6551_rcs_tb.v"
+    },
+    "d760871434dd43b2": {
+      "compile": "passed",
+      "files_matched": 3,
+      "reason": "No explicit self-check success criterion",
+      "repo": "asj108/verilog-digital-design-basics",
+      "revision": "862b6218380393f4eda0ec0b2b116e40623d5852",
+      "simulation": "not_run",
+      "tb": "03-adders/tb_full_adder.v"
+    },
+    "f2af986c23a5e357": {
+      "compile": "passed",
+      "files_matched": 17,
+      "reason": "No explicit self-check success criterion",
+      "repo": "lauchinyuan/Booth4_wallace_MULT16_16",
+      "revision": "6d453ff44567ee35a52a1fb390469ff402a7deb2",
+      "simulation": "not_run",
+      "tb": "testbench/tb_in_0_compressor_4_2.v"
+    },
+    "fb3cc6b323d6af80": {
+      "compile": "passed",
+      "files_matched": 7,
+      "log": "ATUS bit3 (RDRF) set\n  ok:   read STATUS -> /IRQ released\n  ok:   RDRF still set before DATA read\n  ok:   /IRQ stays released while RDRF pending\n  ok:   RX data == 0x41\nTX interrupt:\n  ok:   armed, /IRQ idle (TDRE already high, no edge)\n  ok:   transmitter empty -> /IRQ asserted\n  ok:   STATUS bit4 (TDRE) set\n  ok:   read STATUS -> /IRQ released (TX)\nmodem-line interrupt (unmaskable):\n  ok:   DCD change -> /IRQ asserted\n  ok:   STATUS bit5 (DCD) = /DCD level (0 when pin low)\n  ok:   read STATUS -> /IRQ released (DCD)\n  ok:   DSR change -> /IRQ asserted\n  ok:   STATUS bit6 (DSR) = /DSR level (0 when pin low)\nPASS: interrupts (Phase 2)\ntb/acia6551_irq_tb.v:145: $finish called at 3845000 (1ps)\n",
+      "repo": "crmaykish/verilog-65c51",
+      "revision": "bb36b6f1f144cd70950211482715f28cd074f33d",
+      "simulation": "passed",
+      "tb": "tb/acia6551_irq_tb.v"
+    },
+    "ff5fcb0e356487a8": {
+      "compile": "not_run",
+      "files_matched": 15,
+      "reason": "External dependency or file access",
+      "repo": "s-bear/verilog-basics",
+      "revision": "cefc07d3bf2ce3878691c97f9a8e7f765d102ee1",
+      "simulation": "not_run",
+      "tb": "tests/test_ram_dp.v"
+    }
+  },
+  "row_counts": {
+    "pretrain": 33,
+    "sft": 8
+  },
+  "simulation": {
+    "not_run": 23,
+    "passed": 8
+  },
+  "source_holds": {},
+  "waveform_index_revision": "41e578163f846962a95ba315a32b19fd886e0309"
+}
