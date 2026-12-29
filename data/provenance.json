@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "rule": "Separate design origin, observation method, de-identification and license review. Only explicitly verified and authorized anonymized physical measurements enter real_deidentified.",
+  "real_deidentified": [
+    {
+      "dataset": "UCI SECOM",
+      "design_origin": "semiconductor_production_entities",
+      "observation_origin": "manufacturing_sensor_measurement",
+      "deidentification": "anonymous_sensor_columns_and_timestamps_removed",
+      "source": "https://archive.ics.uci.edu/dataset/179/secom",
+      "path": "real-deidentified/secom",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "real_measurement_candidates": [
+    {
+      "dataset": "rmems/spikenaut-fpga-sessions",
+      "design_origin": "public_hardware_design",
+      "observation_origin": "fpga_board_measurement",
+      "deidentification": "unverified",
+      "evidence": "https://huggingface.co/datasets/rmems/spikenaut-fpga-sessions",
+      "admitted": false
+    }
+  ],
+  "simulation_and_eda": [
+    {
+      "dataset": "FlowStateResearch/flowtraj-fpga",
+      "scope": "generated train subset",
+      "design_origin": "generated",
+      "observation_origin": "eda_tool_run",
+      "path": "training/flowtraj/second-pass",
+      "real_measurement": false
+    },
+    {
+      "dataset": "gcSniper2/analog-circuits-sky130",
+      "scope": "staged",
+      "design_origin": "mixed_public_and_transformed",
+      "observation_origin": "spice_simulation",
+      "report": "../inventory/batches/second-pass.json",
+      "real_measurement": false
+    },
+    {
+      "dataset": "beibeifeng/openrtl-waveform-graph",
+      "scope": "staged",
+      "design_origin": "public_rtl_design",
+      "observation_origin": "digital_simulation",
+      "report": "../inventory/batches/waveform-upstream/zubax-audit.json",
+      "real_measurement": false
+    },
+    {
+      "dataset": "clementchamalet/sky130a-layout-verification-pex",
+      "scope": "evaluation index",
+      "design_origin": "public_layout_design",
+      "observation_origin": "eda_tool_run",
+      "report": "../inventory/batches/second-pass.json",
+      "real_measurement": false
+    },
+    {
+      "dataset": "Zubax waveform amplifier from OpenRTL index",
+      "design_origin": "public_rtl_design",
+      "observation_origin": "digital_simulation",
+      "scope": "5 independently replayed testbenches",
+      "path": "training/zubax-waveform",
+      "real_measurement": false
+    },
+    {
+      "dataset": "HeliosLM FIFO",
+      "design_origin": "generated",
+      "observation_origin": "digital_simulation",
+      "scope": "original FIFO example",
+      "path": "training/helioslm-fifo",
+      "real_measurement": false
+    }
+  ],
+  "other_materials": [
+    {
+      "dataset": "RTL-OPT / RTL PPA Reviewed",
+      "design_origin": "public_rtl_design",
+      "observation_origin": "benchmark_source",
+      "path": "evaluation/rtl-opt"
+    },
+    {
+      "dataset": "VeriScope",
+      "design_origin": "authored_benchmark",
+      "observation_origin": "benchmark_testbench",
+      "path": "evaluation/veriscope"
+    },
+    {
+      "dataset": "New-Mode-IC v0.1",
+      "design_origin": "authored_qa",
+      "observation_origin": "no_measurement",
+      "path": "processed"
+    },
+    {
+      "dataset": "New-Mode-IC v0.2",
+      "design_origin": "public_rtl_design",
+      "observation_origin": "source_code_with_simulation_checks",
+      "path": "commercial"
+    }
+  ]
+}

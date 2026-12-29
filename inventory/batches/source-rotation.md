@@ -1,0 +1,12 @@
+# 来源轮转审核
+
+按来源顺序审核许可及对应原件，清洗合格子集，复跑适用的验证，再进入下一来源。有缺口时保留待核结论，不以许可证标签或历史仿真声明代替证据。真实脱敏实测始终单独登记。
+
+| 来源 | 本轮处置 |
+| --- | --- |
+| OpenRTL 波形 / Zubax | 8 个源码包对照固定提交，5 个通过自检复跑，生成 [MIT 训练子集](../../data/training/zubax-waveform/README.md)。 |
+| Spikenaut FPGA Sessions | 检查了固定版本 `1ec6bd4b5b9f3a571d4d6b6267888bcc69cdfc64` 的 4 份发布清单。能确认 FPGA 上板采集和部分回放记录，未找到脱敏说明；MIT、Apache-2.0 标签的逐文件适用范围也未确定。仍为真实硬件候选。 |
+| HeliosLM HDL Demo | FIFO 独立复跑通过，生成 [Apache-2.0 训练子集](../../data/training/helioslm-fifo/README.md)。UART 保留在上游版本待核，仲裁器待可用的 SVA 仿真环境。 |
+| UCI SECOM | 从作者发布入口下载原包，确认产线测量和 CC BY 4.0。去除时间戳，按时间顺序切分，形成 [独立实测训练与评测包](../../data/real-deidentified/secom/README.md)。 |
+
+下一批按审核线索优先核对 Analog SKY130 的三组源网表映射和剩余 OpenRTL 仿真仓库。对非商用、文件缺失、权限或工具阻塞分别记账。

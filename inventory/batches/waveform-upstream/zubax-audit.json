@@ -1,0 +1,99 @@
+{
+  "source": "https://github.com/Zubax/waveform_amplifier/tree/9c129a2c2a66b6a36450cc58fec9687af55288de",
+  "upstream_license": "MIT",
+  "upstream_notice": "Zubax-MIT.txt",
+  "license_sha256": "2f8831a7bcb774da1849517878ea7b8e64123974205bed2bdb7ad8a351598b63",
+  "audited": "source bundles and source license",
+  "observations": "digital_simulation",
+  "waveform_redistribution_checked": false,
+  "rows": [
+    {
+      "sample_id": "0354cc001eed464a",
+      "repo": "Zubax/waveform_amplifier",
+      "revision": "9c129a2c2a66b6a36450cc58fec9687af55288de",
+      "files": 16,
+      "exact": 16,
+      "newline_only": 0,
+      "missing": [],
+      "changed": [],
+      "declared": "MIT"
+    },
+    {
+      "sample_id": "62b73780c7814ba1",
+      "repo": "Zubax/waveform_amplifier",
+      "revision": "9c129a2c2a66b6a36450cc58fec9687af55288de",
+      "files": 16,
+      "exact": 16,
+      "newline_only": 0,
+      "missing": [],
+      "changed": [],
+      "declared": "MIT"
+    },
+    {
+      "sample_id": "01114e6e9c38eaed",
+      "repo": "Zubax/waveform_amplifier",
+      "revision": "9c129a2c2a66b6a36450cc58fec9687af55288de",
+      "files": 16,
+      "exact": 16,
+      "newline_only": 0,
+      "missing": [],
+      "changed": [],
+      "declared": "MIT"
+    },
+    {
+      "sample_id": "da8d0317c964c300",
+      "repo": "Zubax/waveform_amplifier",
+      "revision": "9c129a2c2a66b6a36450cc58fec9687af55288de",
+      "files": 16,
+      "exact": 16,
+      "newline_only": 0,
+      "missing": [],
+      "changed": [],
+      "declared": "MIT"
+    },
+    {
+      "sample_id": "b1d43ee2e5c0f501",
+      "repo": "Zubax/waveform_amplifier",
+      "revision": "9c129a2c2a66b6a36450cc58fec9687af55288de",
+      "files": 16,
+      "exact": 16,
+      "newline_only": 0,
+      "missing": [],
+      "changed": [],
+      "declared": "MIT"
+    },
+    {
+      "sample_id": "81780510214e0538",
+      "repo": "Zubax/waveform_amplifier",
+      "revision": "9c129a2c2a66b6a36450cc58fec9687af55288de",
+      "files": 16,
+      "exact": 16,
+      "newline_only": 0,
+      "missing": [],
+      "changed": [],
+      "declared": "MIT"
+    },
+    {
+      "sample_id": "8b8aaba5e1829c57",
+      "repo": "Zubax/waveform_amplifier",
+      "revision": "9c129a2c2a66b6a36450cc58fec9687af55288de",
+      "files": 16,
+      "exact": 16,
+      "newline_only": 0,
+      "missing": [],
+      "changed": [],
+      "declared": "MIT"
+    },
+    {
+      "sample_id": "d6a25af3fa103437",
+      "repo": "Zubax/waveform_amplifier",
+      "revision": "9c129a2c2a66b6a36450cc58fec9687af55288de",
+      "files": 16,
+      "exact": 16,
+      "newline_only": 0,
+      "missing": [],
+      "changed": [],
+      "declared": "MIT"
+    }
+  ]
+}

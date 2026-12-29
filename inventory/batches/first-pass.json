@@ -1,0 +1,250 @@
+{
+  "analog": {
+    "duplicate_source_circuit_ids": 0,
+    "exact_netlist_repeat_count": 67064,
+    "splits": {
+      "failed": {
+        "by_source": {
+          "analogtobi": 2173,
+          "ocb": 10
+        },
+        "rows": 2183
+      },
+      "test": {
+        "by_source": {
+          "analoggym": 60,
+          "analogtobi": 10349,
+          "ocb": 8993
+        },
+        "rows": 19402
+      },
+      "train": {
+        "by_source": {
+          "analoggym": 380,
+          "analogtobi": 47334,
+          "ocb": 41994
+        },
+        "rows": 89708
+      },
+      "validation": {
+        "by_source": {
+          "analoggym": 60,
+          "analogtobi": 10053,
+          "ocb": 9003
+        },
+        "rows": 19116
+      }
+    },
+    "status": "staged_source_dataset_mapping_requires_record_level_reconciliation",
+    "train_eval_crossing_base_ids": 0,
+    "train_eval_crossing_exact_netlist_hashes": 3
+  },
+  "downloaded_bytes": 216641930,
+  "downloaded_files": 33,
+  "sky130_layout": {
+    "decisions": {
+      "alias_only": {
+        "alias_only": 7823
+      },
+      "drc_fail": {
+        "materialized": 1
+      },
+      "eda_error": {
+        "materialized": 151
+      },
+      "excluded": {
+        "excluded": 422
+      },
+      "golden_not_independent": {
+        "materialized": 100
+      },
+      "label_invalid": {
+        "materialized": 93
+      },
+      "lvs_fail": {
+        "materialized": 17
+      },
+      "policy_blocked": {
+        "policy_blocked": 21
+      },
+      "verified": {
+        "materialized": 3005
+      }
+    },
+    "layout_decision_rows": 11633,
+    "source_revision_missing": 0,
+    "status": "evaluation_metadata_staged_no_layout_payload_exported",
+    "upstream_verified_candidates": 3005
+  },
+  "sources": {
+    "FlowStateResearch": {
+      "downloaded": {
+        "NOTICE.md": {
+          "bytes": 16932,
+          "sha256": "d23dc3a2ec58fe492d1d0aa4410d4e420ee8c8716d5c3b3f9f4a214cce7250ad"
+        },
+        "README.md": {
+          "bytes": 27957,
+          "sha256": "35959cbca86d1d29276a87a4587f5e86f413982f870d09ffb9254fe77d5caea2"
+        },
+        "data/manifests/designs.parquet": {
+          "bytes": 14032,
+          "sha256": "098d14787548bcfc65013582c90cc870deddd82bd231a14cc491b625c004f069"
+        },
+        "data/pnr_transitions/train-00000.parquet": {
+          "bytes": 1844469,
+          "sha256": "bdfa4ae51834bac7de35cc79595ce36b9b7dafe78516b38a09bc364156da8bef"
+        },
+        "data/synth_transitions/train-00000.parquet": {
+          "bytes": 601648,
+          "sha256": "38721947624c17ce126d3bd84bda8efba79bd9dcc8c41eda74f299ed209b87a7"
+        }
+      },
+      "repo": "FlowStateResearch/flowtraj-fpga",
+      "revision": "6cb29e3b5e6cd2cdc0699af8bad23f7085069556"
+    },
+    "beibeifeng": {
+      "downloaded": {
+        "AUDIT_REPORT.md": {
+          "bytes": 2785,
+          "sha256": "10387a5d7b7232cc0cebcd5c486dad492fe6c2469e66737bafbb80b2d76772d2"
+        },
+        "LICENSE_ATTRIBUTION.md": {
+          "bytes": 94744,
+          "sha256": "9ec4c6641462fea89ecf1118b419c749c022143a77b6537648b8f721bffb088d"
+        },
+        "README.md": {
+          "bytes": 7967,
+          "sha256": "7f792cb44f2f513936d5dc2ae9e68cfe618c9c00100eaba7a6f90530607be2ae"
+        },
+        "data/repos/train-00000.parquet": {
+          "bytes": 105381,
+          "sha256": "537e02fce8d68d034f28851d2cfc51bc5b8537f6e2d15f39e4ee446e7004684c"
+        },
+        "data/waveforms/train-00000.parquet": {
+          "bytes": 23127546,
+          "sha256": "1203ce6def3e358fd491de6ebdadd4e9b89d8098e5ee2cc3339b017969af807d"
+        },
+        "data/waveforms/train-00001.parquet": {
+          "bytes": 21968719,
+          "sha256": "56bd30b4869b6dbb82ae11c086e03c446647dd6110868f462e33e5a0573c5e53"
+        },
+        "data/waveforms/train-00002.parquet": {
+          "bytes": 23065657,
+          "sha256": "17d32395bbed3813a054ec2c5073e06511419d884bba71c990058255ed869e99"
+        },
+        "data/waveforms/train-00003.parquet": {
+          "bytes": 23954518,
+          "sha256": "2cf099f4b26b8c573ae7286f1fb88592321f37c240ad15ea6b0a96343ba4d464"
+        },
+        "data/waveforms/train-00004.parquet": {
+          "bytes": 24600575,
+          "sha256": "b5e0c9eb1af20ea471aace8719488426e624976d1ef4579890fbbf027be159a7"
+        },
+        "data/waveforms/train-00005.parquet": {
+          "bytes": 18328341,
+          "sha256": "5880a2c62126b113c35bd580a1b6ae3ffc94dbef83722187c3b9dbdbe58dec63"
+        }
+      },
+      "repo": "beibeifeng/openrtl-waveform-graph",
+      "revision": "41e578163f846962a95ba315a32b19fd886e0309"
+    },
+    "clementchamalet": {
+      "downloaded": {
+        "LICENSE": {
+          "bytes": 11347,
+          "sha256": "1721990c244cbbe0b2279deeb855c26df267a34d9c7a49381699bdf252f9e9e7"
+        },
+        "README.md": {
+          "bytes": 5032,
+          "sha256": "961e57f76f3871dbfe80ee7de1f874da57cae6ee172fccf60ec1cd413960df32"
+        },
+        "RELEASE_DECISIONS.jsonl": {
+          "bytes": 6983702,
+          "sha256": "279d8040e989c5db0cece04dae989bff2b8948a072915b8d146ee396740026ec"
+        },
+        "TAXONOMY.jsonl": {
+          "bytes": 6152049,
+          "sha256": "5e58e717aa0bf5762daba515d7ff70f2caed0ea14a2a4a32001c90c84aa67162"
+        },
+        "THIRD_PARTY_NOTICES.md": {
+          "bytes": 355182,
+          "sha256": "d2c86e5f06b18bcf3b1a8b20bca77080156c4d1bebba179ff5784a2c2731a62f"
+        },
+        "release/0.3.0/RELEASE_CANDIDATE.json": {
+          "bytes": 10935,
+          "sha256": "8a71a29fa67e303a5e7b97e48fb22b674cf3a40d750e9dfb4977d625a9c06085"
+        },
+        "release/0.3.0/SHA256SUMS": {
+          "bytes": 4549,
+          "sha256": "9158f0e43b8665f688f8da3a5fb10625563eca86155bb5230febfdea8e3899c6"
+        }
+      },
+      "repo": "clementchamalet/sky130a-layout-verification-pex",
+      "revision": "519c77e726be48ef239ce1a6eae6f0799b83aa0d"
+    },
+    "gcSniper2": {
+      "downloaded": {
+        "LICENSE": {
+          "bytes": 10745,
+          "sha256": "a3e1f1bf60274084ea9f5beca32c41a305235202af338ca6ff0107760708e00e"
+        },
+        "LICENSES/LICENSE-AnalogGym": {
+          "bytes": 1496,
+          "sha256": "26df535d2169e286f42e66fe216c4d583de613ab1092c7e7672641f5a8ebc99f"
+        },
+        "LICENSES/LICENSE-AnalogToBi": {
+          "bytes": 1768,
+          "sha256": "8cfe351ecbdf40171bf1606cdd9dbcbc0d37e4dd2ffd5979b02a3a0fa43f61d1"
+        },
+        "LICENSES/LICENSE-OCB": {
+          "bytes": 1067,
+          "sha256": "eb452502050952d76c8405fc37cedf9d72f2e43bb194949c55f0acf11540238e"
+        },
+        "NOTICE": {
+          "bytes": 3961,
+          "sha256": "b836e3403b03584bff23ee42fad51e225624531f0cad3f565fa900d0068c2215"
+        },
+        "README.md": {
+          "bytes": 30617,
+          "sha256": "7b65592d2452062d43e4e43e420825aded924c7ad8e5f19ae39a6efafd13e53e"
+        },
+        "dataset_schema.md": {
+          "bytes": 19109,
+          "sha256": "4bf96e2dba98baa18a49454ff38f2cb51d527f5ae1be611957bfaf17f53783ee"
+        },
+        "default/failed-00000-of-00001.parquet": {
+          "bytes": 329304,
+          "sha256": "d42719c3deae866b161df2aefa7f1045523a518575eab9f9bb3686253109cd27"
+        },
+        "default/test-00000-of-00001.parquet": {
+          "bytes": 10108184,
+          "sha256": "760da5b296919a92b0b0521388eeeb6f2b9098dfb0780ab263f525978463b863"
+        },
+        "default/train-00000-of-00001.parquet": {
+          "bytes": 44871942,
+          "sha256": "898169f60c113665819ac74fa85af71661f123dc922050cc6b3e017d000889f7"
+        },
+        "default/validation-00000-of-00001.parquet": {
+          "bytes": 9979670,
+          "sha256": "208149dd54a62fa67b40be24a754d915c2d75268deb6630971337f9e32a1f55b"
+        }
+      },
+      "repo": "gcSniper2/analog-circuits-sky130",
+      "revision": "faff4be8a3e231a1ad052a71df41290aee9ae527"
+    }
+  },
+  "waveforms": {
+    "counts": {
+      "matched_repo_license_and_source_hash_present": 1469,
+      "rows": 1472
+    },
+    "quarantined_by_repository": {
+      "bmartini/verilog-arbiter": 3
+    },
+    "repeated_trace_fingerprints": 0,
+    "repositories": 716,
+    "shards": 6,
+    "status": "staged_source_bundles_not_yet_matched_to_upstream_files"
+  }
+}

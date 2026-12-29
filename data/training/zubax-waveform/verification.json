@@ -1,0 +1,84 @@
+{
+  "archive_sha256": "d36773fc9743010215d378da9677bd8e705083c587665580277fcd4c429c55ee",
+  "checks": {
+    "01114e6e9c38eaed": {
+      "compile": "passed",
+      "diagnostic": "",
+      "files_matched": 16,
+      "original_tb": "hdl/cic_comb_m1_tb.v",
+      "simulation": "passed",
+      "stdout": "VCD info: dumpfile cic_comb_m1_tb.vcd opened for output.\nhdl/cic_comb_m1_tb.v:46: $finish called at 80 (1ns)\n"
+    },
+    "0354cc001eed464a": {
+      "compile": "passed",
+      "diagnostic": "",
+      "files_matched": 16,
+      "original_tb": "hdl/q_cast_p_tb.v",
+      "simulation": "passed",
+      "stdout": "VCD info: dumpfile q_cast_p_tb.vcd opened for output.\nhdl/q_cast_p_tb.v:62: $finish called at 14 (1ns)\n"
+    },
+    "62b73780c7814ba1": {
+      "compile": "passed",
+      "diagnostic": "",
+      "files_matched": 16,
+      "original_tb": "hdl/cast_signed_p2_tb.v",
+      "simulation": "passed",
+      "stdout": "VCD info: dumpfile cast_signed_p2_tb.vcd opened for output.\nhdl/cast_signed_p2_tb.v:73: $finish called at 110 (1ns)\n"
+    },
+    "81780510214e0538": {
+      "compile": "passed",
+      "diagnostic": "",
+      "files_matched": 16,
+      "original_tb": "hdl/deadtime_complementer_tb.v",
+      "simulation": "passed",
+      "stdout": "VCD info: dumpfile deadtime_complementer_tb.vcd opened for output.\nhdl/deadtime_complementer_tb.v:64: $finish called at 460000 (1ps)\n"
+    },
+    "8b8aaba5e1829c57": {
+      "compile": "not_run",
+      "diagnostic": "Required fir_test.N5.Q1015.memb is absent from the pinned archive.",
+      "files_matched": 16,
+      "original_tb": "hdl/fir_tb.v",
+      "simulation": "not_run"
+    },
+    "b1d43ee2e5c0f501": {
+      "compile": "passed",
+      "diagnostic": "",
+      "files_matched": 16,
+      "original_tb": "hdl/cic_decimator_tb.v",
+      "simulation": "passed",
+      "stdout": "VCD info: dumpfile cic_decimator_tb.vcd opened for output.\nhdl/cic_decimator_tb.v:82: $finish called at 4850 (1ns)\n"
+    },
+    "d6a25af3fa103437": {
+      "compile": "not_run",
+      "diagnostic": "Testbench has no active REQUIRE checks.",
+      "files_matched": 16,
+      "original_tb": "hdl/freqdivc_tb.v",
+      "simulation": "not_run"
+    },
+    "da8d0317c964c300": {
+      "compile": "not_run",
+      "diagnostic": "Testbench has no active REQUIRE checks.",
+      "files_matched": 16,
+      "original_tb": "hdl/cic_decimator_fir_tb.v",
+      "simulation": "not_run"
+    }
+  },
+  "output_sha256": {
+    "pretrain.jsonl": "047f7280a31164a62f3ce6d69f4486582d29c20491963625a4bc98eea83f5a25",
+    "sft.jsonl": "e17b13a1e893d9c99f3d39cd584c43aafb30719719ab4880b6a6a0c16a4d92bf"
+  },
+  "pretrain_rows": 20,
+  "repo": "Zubax/waveform_amplifier",
+  "revision": "9c129a2c2a66b6a36450cc58fec9687af55288de",
+  "sft_rows": 5,
+  "simulation_outcomes": {
+    "not_run": 3,
+    "passed": 5
+  },
+  "simulator": "Icarus Verilog version 13.0 (stable) (v13_0)",
+  "support_sha256": {
+    "62eab2361fc4dbf9.fir.memb": "687e7b14f558b0284b4551681649cd2e7070879bde0cd7027cb80cabf34fe901",
+    "hdl/q.vh": "85a9f07f2fb0b16337c41ed22176ae51db56035c133745345d8b4b1a3cdb0893"
+  },
+  "waveform_index_revision": "41e578163f846962a95ba315a32b19fd886e0309"
+}
