@@ -1,0 +1,132 @@
+{
+  "analog_metric_availability": {
+    "includes_ugf_and_phase": 134,
+    "ugf_or_phase_unavailable": 126
+  },
+  "baseline_secom": {
+    "always_pass_accuracy": 0.961864406779661,
+    "always_pass_balanced_accuracy": 0.5,
+    "always_pass_failure_recall": 0.0,
+    "batch_ids_available": false,
+    "failure_rows": 9,
+    "test_failure_prevalence": 0.038135593220338986,
+    "test_rows": 236,
+    "validation_threshold_selection": "validation only"
+  },
+  "by_source": {
+    "AnalogGym SKY130": {
+      "training_only": 260
+    },
+    "Commercial RTL v0.2": {
+      "small_internal_smoke": 5,
+      "training_only": 20
+    },
+    "HeliosLM FIFO": {
+      "training_only": 3
+    },
+    "OpenRTL Zubax": {
+      "training_only": 25
+    },
+    "OpenRTL round 2": {
+      "training_only": 41
+    },
+    "Original Chinese QA": {
+      "internal_only_license_and_expert_review_pending": 32
+    },
+    "RTL PPA Reviewed": {
+      "syntax_smoke_only": 41
+    },
+    "UCI SECOM": {
+      "eligible_measurement_evaluation": 236,
+      "threshold_selection_only": 235,
+      "training_only": 1096
+    },
+    "VeriScope": {
+      "blocked_harness_dependency": 2,
+      "eligible_model_evaluation": 566
+    }
+  },
+  "collision_audit": {
+    "direct_rtlopt_overlap": [],
+    "direct_veriscope_testbench_overlap": [],
+    "method": "exact comment/whitespace-insensitive Verilog token fingerprints; not a semantic equivalence proof",
+    "veriscope_additional_rows_sharing_bench": 59
+  },
+  "groups": [
+    {
+      "disposition": "training_only_current_version",
+      "evidence": "upstream_tool_result",
+      "independent_local_eval": false,
+      "local_shards_missing": [],
+      "pretrain_rows": 48750,
+      "sft_rows": 47404,
+      "source": "FlowTraj second pass",
+      "stages": [
+        "synth_transitions",
+        "pnr_transitions"
+      ],
+      "track": "eda_transitions"
+    },
+    {
+      "disposition": "archive_excluded_from_default_training",
+      "evidence": "upstream_tool_result",
+      "exact_id_overlap_with_current": 48750,
+      "local_shards_missing": [],
+      "pretrain_rows": 57314,
+      "source": "FlowTraj first pass",
+      "track": "eda_transitions"
+    },
+    {
+      "candidates": 3005,
+      "disposition": "hold_index_only",
+      "evidence": "index_only",
+      "needs": [
+        "bundle license",
+        "matched physical checks"
+      ],
+      "source": "SKY130A layout PEX",
+      "track": "layout"
+    }
+  ],
+  "inventory": {
+    "datasets": 476,
+    "dispositions": {
+      "eligible_benchmark_harness": 1,
+      "excluded": 24,
+      "excluded_for_project_rights": 1,
+      "held_access_terms": 21,
+      "held_archive_component_rights": 1,
+      "held_bundle_rights": 1,
+      "held_course_source_rights": 1,
+      "held_evaluation_rights": 19,
+      "held_inventory_candidate": 399,
+      "held_mixed_component_rights": 1,
+      "held_real_candidate": 1,
+      "held_upstream_file_rights": 1,
+      "syntax_smoke_only": 1,
+      "training_only_connectivity_matched_subset": 1,
+      "training_only_verified_subset": 2,
+      "training_only_verified_subsets": 1
+    }
+  },
+  "record_count": 2562,
+  "standard_version": "1.0.0",
+  "veriscope_by_tier": {
+    "L1": {
+      "eligible_model_evaluation": 233
+    },
+    "L2": {
+      "eligible_model_evaluation": 134
+    },
+    "L3": {
+      "eligible_model_evaluation": 106
+    },
+    "L4": {
+      "eligible_model_evaluation": 92
+    },
+    "L5": {
+      "blocked_harness_dependency": 2,
+      "eligible_model_evaluation": 1
+    }
+  }
+}

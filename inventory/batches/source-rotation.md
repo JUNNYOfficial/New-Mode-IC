@@ -17,3 +17,7 @@
 | --- | --- |
 | OpenRTL 回源第二轮 | 4 个固定上游仓库。24 个样本包编译通过，ACIA 的 8 个自检测试台复跑通过。导出 [33 条预训练、8 条 SFT](../../data/training/openrtl-round-2/README.md)。 |
 | AnalogGym SKY130 | 核对第二轮清理后的 340 条 AnalogGym 训练记录。13 个放大器家族的 260 条与固定上游网表连通关系匹配，导出两种训练格式。80 条待匹配。指标来自发布者 ngspice 仿真，见 [AnalogGym 子集](../../data/training/analoggym-sky130/README.md)。 |
+
+## 统一评测标准下的待核轮转
+
+[本轮回执](pending-review.json)记录 7 个候选的证据、具体缺口和复核状态，并同步到[候选筛选表](../evaluation-screen.csv)。SKY130 按逐单元清单排除别名，Spikenaut 保持真实硬件候选分区。Icarus Verilog 13.0 复跑独立评测，与已登记的逐题回执一致。
