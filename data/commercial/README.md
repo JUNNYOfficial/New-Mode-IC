@@ -1,7 +1,7 @@
 ---
 license: other
 license_name: mit-and-cc0-1-0
-license_link: LICENSES.md
+license_link: https://github.com/JUNNYOfficial/New-Mode-IC/blob/main/data/commercial/LICENSES.md
 language:
   - en
 tags:
