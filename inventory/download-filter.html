@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IC 数据集下载登记</title>
+<style>
+body { font: 16px system-ui, sans-serif; max-width: 76rem; margin: 2rem auto; padding: 0 1rem; color: #172437 }
+fieldset { display: flex; flex-wrap: wrap; gap: 1rem; padding: 1rem; border: 1px solid #a7b4c4 }
+label { display: grid; gap: .3rem }
+input, select { font: inherit; padding: .35rem }
+.overflow { overflow: auto }
+table { border-collapse: collapse; width: 100%; font-size: .9rem }
+th, td { padding: .5rem; border-bottom: 1px solid #ccd4df; text-align: left; vertical-align: top }
+</style>
+<h1>IC 数据集下载登记</h1>
+<p>选取 <a href="download-provenance.csv" download>下载登记 CSV</a> 后，可按数据集、下载状态和授权证据筛选。原始文件保存在本地待核验区。</p>
+<fieldset>
+  <legend>筛选下载记录</legend>
+  <label>登记 CSV <input id="file" type="file" accept=".csv,text/csv"></label>
+  <label>数据集或文件 <input id="query" type="search"></label>
+  <label>下载状态 <select id="status"><option value="">全部</option><option value="已下载">已下载</option><option value="下载未完成">下载未完成</option></select></label>
+  <label>授权证据 <select id="rights"><option value="">全部</option><option value="unmarked">正文未标授权</option><option value="terms">正文有条款线索</option><option value="missing">无正文证据</option></select></label>
+</fieldset>
+<p id="count" role="status"></p>
+<div class="overflow"><table><thead id="head"></thead><tbody id="body"></tbody></table></div>
+<script>
+const get = id => document.getElementById(id);
+let header = [];
+let records = [];
+
+function parseCsv(text) {
+  const rows = [];
+  let row = [], field = '', quoted = false;
+  text = text.replace(/^\uFEFF/, '');
+  for (let i = 0; i < text.length; i++) {
+    const token = text[i];
+    if (token === '"' && quoted && text[i + 1] === '"') { field += '"'; i++; }
+    else if (token === '"') quoted = !quoted;
+    else if (!quoted && token === ',') { row.push(field); field = ''; }
+    else if (!quoted && token === '\n') { rows.push([...row, field.replace(/\r$/, '')]); row = []; field = ''; }
+    else field += token;
+  }
+  if (row.length || field) rows.push([...row, field]);
+  return rows;
+}
+
+function render() {
+  const query = get('query').value.trim().toLowerCase();
+  const status = get('status').value;
+  const rights = get('rights').value;
+  const matched = records.filter(row => {
+    const value = row[header.indexOf('当时数据卡授权')] || '';
+    const type = /未见授权|未检出许可/.test(value) ? 'unmarked' : /有许可或条款/.test(value) ? 'terms' : 'missing';
+    return row.slice(0, 3).join(' ').toLowerCase().includes(query) &&
+      (!status || row[header.indexOf('下载状态')].startsWith(status)) && (!rights || type === rights);
+  });
+  get('count').textContent = `${matched.length} / ${records.length} 条记录`;
+  const body = get('body');
+  body.replaceChildren();
+  for (const row of matched) {
+    const tr = body.insertRow();
+    for (const field of row) tr.insertCell().textContent = field;
+  }
+}
+
+get('file').addEventListener('change', async event => {
+  const [file] = event.target.files;
+  if (!file) return;
+  const rows = parseCsv(await file.text());
+  header = rows.shift() || [];
+  if (!['当时数据卡授权', '下载状态'].every(name => header.includes(name))) {
+    records = [];
+    get('head').replaceChildren();
+    get('body').replaceChildren();
+    get('count').textContent = '请选择下载登记 CSV。';
+    return;
+  }
+  records = rows.filter(row => row.length === header.length);
+  get('head').replaceChildren();
+  const tr = get('head').insertRow();
+  for (const name of header) {
+    const th = document.createElement('th');
+    th.scope = 'col';
+    th.textContent = name;
+    tr.append(th);
+  }
+  render();
+});
+for (const id of ['query', 'status', 'rights']) get(id).addEventListener('input', render);
+</script>
+</html>

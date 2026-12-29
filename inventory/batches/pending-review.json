@@ -1,0 +1,85 @@
+{
+  "evaluation_replay": {
+    "matches_existing_checks": true,
+    "rtl_compile_passed": 41,
+    "simulator": "Icarus Verilog version 13.0 (stable) (v13_0)",
+    "veriscope_reference_simulation_passed": 2
+  },
+  "layout": {
+    "input_sha256": {
+      "RELEASE_DECISIONS.jsonl": "279d8040e989c5db0cece04dae989bff2b8948a072915b8d146ee396740026ec",
+      "TAXONOMY.jsonl": "5e58e717aa0bf5762daba515d7ff70f2caed0ea14a2a4a32001c90c84aa67162",
+      "THIRD_PARTY_NOTICES.md": "d2c86e5f06b18bcf3b1a8b20bca77080156c4d1bebba179ff5784a2c2731a62f"
+    },
+    "local_physical_checks_run": 0,
+    "release_status_counts": {
+      "alias_only": 7823,
+      "drc_fail": 1,
+      "eda_error": 151,
+      "excluded": 422,
+      "golden_not_independent": 100,
+      "label_invalid": 93,
+      "lvs_fail": 17,
+      "policy_blocked": 21,
+      "verified": 3005
+    },
+    "verified_distinct_bundles": 3005
+  },
+  "promoted_training_rows": 0,
+  "reviews": [
+    {
+      "checked_revision": "519c77e726be48ef239ce1a6eae6f0799b83aa0d",
+      "dataset": "clementchamalet/sky130a-layout-verification-pex",
+      "evidence": "固定版清单双表逐项一致。3,005 个 verified 单元是上游证据；7,823 个别名排除。待核逐包 LICENSE.source、第三方声明、独立参考与 EDA 日志。",
+      "source_url": "https://huggingface.co/datasets/clementchamalet/sky130a-layout-verification-pex/blob/519c77e726be48ef239ce1a6eae6f0799b83aa0d/README.md",
+      "status": "held_bundle_rights"
+    },
+    {
+      "checked_revision": "1ec6bd4b5b9f3a571d4d6b6267888bcc69cdfc64",
+      "dataset": "rmems/spikenaut-fpga-sessions",
+      "evidence": "4 份本地固定版采集清单中有 1 份标为 deleted；其余另列为真实硬件候选。仍需确认字段脱敏、会话级隔离和 MIT/Apache-2.0 的文件适用范围。",
+      "source_url": "https://huggingface.co/datasets/rmems/spikenaut-fpga-sessions/blob/1ec6bd4b5b9f3a571d4d6b6267888bcc69cdfc64/README.md",
+      "status": "held_real_candidate"
+    },
+    {
+      "checked_revision": null,
+      "dataset": "theepicflyer/openrtlset-permissive-verified",
+      "evidence": "发布者按原数据集的许可字段过滤，并对部分仓库抽查。待取得每条源文件路径、固定提交、许可声明和字节匹配。Verilator lint 只作为静态证据。",
+      "source_url": "https://huggingface.co/datasets/theepicflyer/openrtlset-permissive-verified/blob/c378919c7e0f9105a60434931b402ba57a535412/README.md",
+      "status": "held_upstream_file_rights"
+    },
+    {
+      "checked_revision": null,
+      "dataset": "VN-26/rtl-llm-dataset",
+      "evidence": "发布卡列出 47 条课程衍生样本。MIT 标签之外仍需课程源仓库、固定版本及 RTL、测试台和题面授权。",
+      "source_url": "https://huggingface.co/datasets/VN-26/rtl-llm-dataset/blob/c2b221ee30f3faf47fa71a24fe306b2a1c6ea05f/README.md",
+      "status": "held_course_source_rights"
+    },
+    {
+      "checked_revision": null,
+      "dataset": "vyomaalabs/verixa-dataset",
+      "evidence": "公开预览混有 OpenTitan、Ibex、CORE-V、聚合语料和合成记录。需要分别核对提示、DUT、测试台及源文件声明。",
+      "source_url": "https://huggingface.co/datasets/vyomaalabs/verixa-dataset/blob/02d137d97b28328af0b0c8a4b6dd119a36c32330/README.md",
+      "status": "held_mixed_component_rights"
+    },
+    {
+      "checked_revision": null,
+      "dataset": "hardware-fab/osiris",
+      "evidence": "公开表为物理设计变体索引。GDS、网表和仿真文件位于独立归档；需逐包确认归档与 PDK 权利及可复现配置。",
+      "source_url": "https://huggingface.co/datasets/hardware-fab/osiris/blob/02719f471d74e27759b3c81295e249b4e60f8d37/README.md",
+      "status": "held_archive_component_rights"
+    },
+    {
+      "checked_revision": null,
+      "dataset": "reactive-labs/hardware-verilog-verification",
+      "evidence": "目录可见，直接数据卡打不开；保持评测隔离，等待逐任务许可证与环境清单。",
+      "source_url": "https://huggingface.co/datasets/reactive-labs/hardware-verilog-verification/blob/6f2cc56bffbcd510c6f77576b88408187d5680b9/README.md",
+      "status": "held_evaluation_rights"
+    }
+  ],
+  "schema_version": 1,
+  "spikenaut": {
+    "deleted_sessions": 1,
+    "sessions_reviewed": 4
+  }
+}

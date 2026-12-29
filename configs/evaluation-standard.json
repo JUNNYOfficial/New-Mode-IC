@@ -1,0 +1,82 @@
+{
+  "version": "1.0.0",
+  "admission_gates": [
+    "Record the pinned source and the original split or a reproducible partition rule.",
+    "Verify permission and attribution for the intended reuse; unknown and mixed rights require item-level review.",
+    "Keep authored, source-only, simulated, EDA-derived and physical measurements distinguishable.",
+    "Audit train/evaluation separation by content and by domain-specific group.",
+    "Only report the strongest evaluation actually run, with eligible, executed, failed and blocked counts."
+  ],
+  "tracks": {
+    "rtl_function": {
+      "label": "数字 RTL 与验证",
+      "observation": ["public_rtl_source", "digital_simulation", "benchmark_harness"],
+      "group": "upstream repository, design family, shared testbench category",
+      "conditions": ["top and port interface", "dialect", "reset mode", "clock domain", "parameters", "simulator version", "timeout"],
+      "evidence": ["structural_or_source", "compile", "harness_compile_without_dut", "functional_self_check"],
+      "primary": "self-check pass@1 among eligible tasks; timeouts, build errors and functional mismatches are failures",
+      "secondary": ["DUT compile rate", "harness availability", "failure categories", "per-tier counts"],
+      "score_gate": "A submitted DUT and replayable self-checking harness; standalone harness compile is insufficient."
+    },
+    "rtl_ppa": {
+      "label": "数字 RTL 优化与 PPA",
+      "observation": ["public_rtl_source", "eda_tool_run"],
+      "group": "original and optimized design family, toolchain and target technology",
+      "conditions": ["formal or reference equivalence", "tool and version", "library or FPGA device", "clock constraints", "optimization settings", "seed"],
+      "evidence": ["compile", "functional_self_check", "formal_equivalence", "matched_ppa_run"],
+      "primary": "absolute and relative changes in area, timing and power after equivalence passes on both implementations",
+      "secondary": ["equivalence pass rate", "yield of complete paired runs", "per-target comparisons"],
+      "score_gate": "Equivalence evidence plus paired comparable EDA runs; compile-only material is syntax smoke."
+    },
+    "eda_transitions": {
+      "label": "综合与布局布线流程",
+      "observation": ["eda_tool_run"],
+      "group": "design family and trajectory; keep seed variants together",
+      "conditions": ["synthesis or place/route", "tool and version", "device family", "clock constraints", "action", "seed"],
+      "evidence": ["upstream_tool_result", "local_tool_replay"],
+      "primary": "F1 for route/timing status and MAE per reported metric, with metrics and units kept separate",
+      "secondary": ["route completion", "timing-met rate", "Fmax and WNS per device", "unavailable-target coverage"],
+      "score_gate": "Held-out design groups and compatible flow profiles; training-only traces are not a benchmark."
+    },
+    "spice": {
+      "label": "模拟电路 SPICE",
+      "observation": ["spice_simulation"],
+      "group": "source topology family; keep variations and equivalent circuits together",
+      "conditions": ["DC, AC or transient", "PDK and corner", "supply", "temperature", "load", "netlist mapping", "convergence"],
+      "evidence": ["source_connectivity_match", "upstream_simulation", "local_simulation_replay"],
+      "primary": "compare only applicable metrics, in their units and under matched conditions; report MAE for dB/phase and absolute or relative tolerance for physical quantities",
+      "secondary": ["convergence rate", "metric availability", "family-level error", "failure reason"],
+      "score_gate": "Held-out families and a per-metric availability mask; an absent crossing or unknown label is not zero."
+    },
+    "layout": {
+      "label": "版图与物理验证",
+      "observation": ["eda_tool_run"],
+      "group": "source cell, PDK and process revision; aliases stay in the same group",
+      "conditions": ["PDK", "rule deck and version", "DRC/LVS/PEX stage", "independent reference", "layout or source license"],
+      "evidence": ["index_only", "complete_bundle", "verified_physical_checks"],
+      "primary": "DRC clean and LVS equivalent rates; report PEX metrics only after matched extraction setup",
+      "secondary": ["DRC errors per task", "missing or inconclusive LVS", "PDK-specific counts"],
+      "score_gate": "Correctly licensed original layout bundle and reproducible tool/reference inputs."
+    },
+    "manufacturing": {
+      "label": "真实产线或硬件实测",
+      "observation": ["manufacturing_sensor_measurement", "fpga_board_measurement"],
+      "group": "production batch, device or session; use anonymous stable group IDs if available",
+      "conditions": ["capture origin", "relative time window", "available batch/session mapping", "redaction scope", "feature missingness", "positive-class prevalence"],
+      "evidence": ["candidate_unverified", "pinned_production_measurements"],
+      "primary": "failure recall, balanced accuracy and PR-AUC against pass-only and other task-appropriate baselines",
+      "secondary": ["positive counts", "confusion matrix", "per-window uncertainty", "feature missingness"],
+      "score_gate": "Use earlier train, later validation/test, isolate known groups; if batch IDs were not released, disclose that the split is chronological only."
+    },
+    "technical_qa": {
+      "label": "技术知识问答",
+      "observation": ["authored_qa"],
+      "group": "topic and problem family",
+      "conditions": ["question scope", "expert reference", "rubric", "answer format"],
+      "evidence": ["structural_only", "expert_reviewed"],
+      "primary": "technical correctness and completeness scored against an expert-reviewed rubric",
+      "secondary": ["unsupported claims", "per-topic coverage"],
+      "score_gate": "Reviewed acceptable answers and usage rights; structural checks only qualify for internal smoke tests."
+    }
+  }
+}

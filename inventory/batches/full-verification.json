@@ -1,0 +1,43 @@
+{
+  "decisions": {
+    "仅放行已逐项核验的独立评测": 2,
+    "仅放行既有核验子集": 4,
+    "待补原件或授权": 424,
+    "待访问条款": 21,
+    "排除": 25
+  },
+  "inputs_sha256": {
+    "cards.jsonl": "83f7a8b66e1dd1bbddf7e680ce0ad862888c6e0546724f93b9bb9020edbdf572",
+    "evaluation-screen.csv": "235a75a5f4a6e86cd4889f4ede7a50b1ee42c21a0c0b1a28e11d9935949dd582",
+    "hugging-face-ic-datasets.csv": "a7bfc2d447a4d5df2515e32124d9fbdd0ad9ab805bdb6243db6b6aa0a023e7e9",
+    "page-access.json": "d3c1f298f9bcb28255d5a6852aaa5e14e5b52fbb1ff20e5612567635c11a2950",
+    "rights-results.jsonl": "17a5d85f5e58a9430434cf015b64c80a6d2c3b417aaf59abb59e9fc265a7f779",
+    "structures.jsonl": "747382057c7b84871c1450b5078428f2416ac1a0271db8afa58cc608c6b7f96c"
+  },
+  "license_body_statuses": {
+    "当前网页正文未见授权声明": 1,
+    "快照正文有许可或条款线索；需核对适用范围": 93,
+    "快照正文未检出许可声明": 272,
+    "无正文快照，未判断": 110
+  },
+  "page_access_statuses": {
+    "浏览器已打开并查看": 1,
+    "网页可读取": 186,
+    "网页抓取失败，实际访问状态未确认": 289
+  },
+  "scope": "complete inventory against previously captured fixed-revision Hub evidence",
+  "structure_statuses": {
+    "HTTP 501": 66,
+    "受限，未接受条款": 22,
+    "可读取结构": 311,
+    "无结构": 77
+  },
+  "totals": {
+    "card_captured": 366,
+    "gated": 22,
+    "repositories_with_rights_text": 42,
+    "reviewed": 476,
+    "rights_documents_read": 65,
+    "rights_paths_found": 52
+  }
+}

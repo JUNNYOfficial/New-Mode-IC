@@ -67,9 +67,17 @@ python3 -m src.build --check
 
 校验包括必填字段、ID 和规范化问题重复、任务族跨分区，以及导出文件逐字节复现。样本的质量标记为 `structural_checks_only`，尚未进行 EDA 工具验证和独立专家评审。数据集尚未指定开放许可证。
 
+## 未标授权的下载登记
+
+[下载来源与授权观察 CSV](inventory/download-provenance.csv)逐文件登记固定版本、下载地址、实际下载时间（UTC）、下载状态和该版本的数据卡授权证据。[本地筛选页](inventory/download-filter.html)可按数据集、下载状态和正文授权筛选，也可以直接用 Excel 打开 CSV。
+
+原件存放在 Git 忽略的 `.local-dataset-review/` 目录。下载记录只用于取证和筛选，取得商用、修改及再发布授权后才进入公开数据和训练导出。历史缓存的下载时间来自 Hugging Face 下载回执；当时没有保存授权观察时，单独标注为固定版本事后复核。
+
 ## 独立评测
 
 [评测目录](data/evaluation/README.md)保留 RTL PPA Reviewed 的 41 条原始评测 RTL，以及 VeriScope 的 568 道公开评测题。文件附上来源、许可和 Icarus 验证回执。此目录不参与预训练及 SFT 数据构建。
+
+[统一评测标准 v1.0.0](data/evaluation/STANDARD.md)按任务类型、流程阶段与实测采集窗口定义准入和指标。首轮重筛结果见[本地数据报告](data/evaluation/assessment/screen.json)与 [Hugging Face 候选表](inventory/evaluation-screen.csv)。
 
 ## 训练资料、真实测量和清单
 
