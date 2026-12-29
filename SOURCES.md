@@ -32,3 +32,8 @@
 - **VeriScope** 已从作者 GitHub 固定版本核对并仿真两道公开样题。Harvard Dataverse v2 的元数据和打包下载端点均返回 HTTP 403，本轮未纳入其余题目。
 
 两套样本均收录于 [独立评测目录](data/evaluation/README.md)。
+
+## 已授权的 Hugging Face 回读
+
+- **RTL PPA Reviewed**：固定 HF 提交 `d3fe8627b9b0aaf7851a7f271218d0ade8862a33` 的逐条授权和原始载荷均已下载。41 条全部与先前固定 GitHub 上游逐字节匹配，原分区全部为评测。
+- **VeriScope**：固定 HF 提交 `1dedc7a214d805a17f291a76272b8efb645d51a1` 提供 Dataverse 原始归档及 CC BY 4.0 许可。568 道原题及 1,704 个原始文件逐一匹配，保持 test 分区。详见[审计与编译回执](data/evaluation/veriscope/full-audit.json)。
