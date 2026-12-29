@@ -1,0 +1,402 @@
+{
+  "analog": {
+    "counts": {
+      "input_train": 89708,
+      "removed_exact_train_duplicate": 3,
+      "removed_train_eval_overlap": 42,
+      "retained_train": 89663
+    },
+    "preserved_nontraining_splits": {
+      "failed": {
+        "rows": 2183,
+        "sha256": "d42719c3deae866b161df2aefa7f1045523a518575eab9f9bb3686253109cd27"
+      },
+      "test": {
+        "rows": 19402,
+        "sha256": "760da5b296919a92b0b0521388eeeb6f2b9098dfb0780ab263f525978463b863"
+      },
+      "validation": {
+        "rows": 19116,
+        "sha256": "208149dd54a62fa67b40be24a754d915c2d75268deb6630971337f9e32a1f55b"
+      }
+    },
+    "revision": "faff4be8a3e231a1ad052a71df41290aee9ae527",
+    "same_conditions_distinct_metrics_groups": 0,
+    "source": "gcSniper2/analog-circuits-sky130",
+    "staged_train_filename": "analog-train-staged.parquet",
+    "staged_train_sha256": "3b183d247721cddf054a7eb70f5490706c88f1b35091d1bd224c41e25b4ffbb9",
+    "status": "staged_only_source_licenses_not_yet_reconciled",
+    "training_netlists_removed_for_eval_overlap": [
+      {
+        "circuit_id": "ocb_sky130_301_22989",
+        "eval_splits": [
+          "validation"
+        ],
+        "netlist_sha256": "1b05218ad39d8ba41c0302294396d52ae40be4dca41e5e6fdbda94f066981a2c",
+        "source_dataset": "ocb"
+      },
+      {
+        "circuit_id": "ocb_sky130_301_37720",
+        "eval_splits": [
+          "test"
+        ],
+        "netlist_sha256": "d5f2d63cefc2c02314e51f628218847b283911eddf388a224f8473decd3e9664",
+        "source_dataset": "ocb"
+      },
+      {
+        "circuit_id": "analoggym_ldo_ldo_1_s000",
+        "eval_splits": [
+          "test"
+        ],
+        "netlist_sha256": "799da93d03452a105201c674136c27b8b903cff63fd170abb2d8d52bc4ae54f9",
+        "source_dataset": "analoggym"
+      },
+      {
+        "circuit_id": "analoggym_ldo_ldo_1_s001",
+        "eval_splits": [
+          "test"
+        ],
+        "netlist_sha256": "799da93d03452a105201c674136c27b8b903cff63fd170abb2d8d52bc4ae54f9",
+        "source_dataset": "analoggym"
+      },
+      {
+        "circuit_id": "analoggym_ldo_ldo_1_s002",
+        "eval_splits": [
+          "test"
+        ],
+        "netlist_sha256": "799da93d03452a105201c674136c27b8b903cff63fd170abb2d8d52bc4ae54f9",
+        "source_dataset": "analoggym"
+      },
+      {
+        "circuit_id": "analoggym_ldo_ldo_1_s003",
+        "eval_splits": [
+          "test"
+        ],
+        "netlist_sha256": "799da93d03452a105201c674136c27b8b903cff63fd170abb2d8d52bc4ae54f9",
+        "source_dataset": "analoggym"
+      },
+      {
+        "circuit_id": "analoggym_ldo_ldo_1_s004",
+        "eval_splits": [
+          "test"
+        ],
+        "netlist_sha256": "799da93d03452a105201c674136c27b8b903cff63fd170abb2d8d52bc4ae54f9",
+        "source_dataset": "analoggym"
+      },
+      {
+        "circuit_id": "analoggym_ldo_ldo_1_s005",
+        "eval_splits": [
+          "test"
+        ],
+        "netlist_sha256": "799da93d03452a105201c674136c27b8b903cff63fd170abb2d8d52bc4ae54f9",
+        "source_dataset": "analoggym"
+      },
+      {
+        "circuit_id": "analoggym_ldo_ldo_1_s006",
+        "eval_splits": [
+          "test"
+        ],
+        "netlist_sha256": "799da93d03452a105201c674136c27b8b903cff63fd170abb2d8d52bc4ae54f9",
+        "source_dataset": "analoggym"
+      },
+      {
+        "circuit_id": "analoggym_ldo_ldo_1_s007",
+        "eval_splits": [
+          "test"
+        ],
+        "netlist_sha256": "799da93d03452a105201c674136c27b8b903cff63fd170abb2d8d52bc4ae54f9",
+        "source_dataset": "analoggym"
+      },
+      {
+        "circuit_id": "analoggym_ldo_ldo_1_s008",
+        "eval_splits": [
+          "test"
+        ],
+        "netlist_sha256": "799da93d03452a105201c674136c27b8b903cff63fd170abb2d8d52bc4ae54f9",
+        "source_dataset": "analoggym"
+      },
+      {
+        "circuit_id": "analoggym_ldo_ldo_1_s009",
+        "eval_splits": [
+          "test"
+        ],
+        "netlist_sha256": "799da93d03452a105201c674136c27b8b903cff63fd170abb2d8d52bc4ae54f9",
+        "source_dataset": "analoggym"
+      },
+      {
+        "circuit_id": "analoggym_ldo_ldo_1_s010",
+        "eval_splits": [
+          "test"
+        ],
+        "netlist_sha256": "799da93d03452a105201c674136c27b8b903cff63fd170abb2d8d52bc4ae54f9",
+        "source_dataset": "analoggym"
+      },
+      {
+        "circuit_id": "analoggym_ldo_ldo_1_s011",
+        "eval_splits": [
+          "test"
+        ],
+        "netlist_sha256": "799da93d03452a105201c674136c27b8b903cff63fd170abb2d8d52bc4ae54f9",
+        "source_dataset": "analoggym"
+      },
+      {
+        "circuit_id": "analoggym_ldo_ldo_1_s012",
+        "eval_splits": [
+          "test"
+        ],
+        "netlist_sha256": "799da93d03452a105201c674136c27b8b903cff63fd170abb2d8d52bc4ae54f9",
+        "source_dataset": "analoggym"
+      },
+      {
+        "circuit_id": "analoggym_ldo_ldo_1_s013",
+        "eval_splits": [
+          "test"
+        ],
+        "netlist_sha256": "799da93d03452a105201c674136c27b8b903cff63fd170abb2d8d52bc4ae54f9",
+        "source_dataset": "analoggym"
+      },
+      {
+        "circuit_id": "analoggym_ldo_ldo_1_s014",
+        "eval_splits": [
+          "test"
+        ],
+        "netlist_sha256": "799da93d03452a105201c674136c27b8b903cff63fd170abb2d8d52bc4ae54f9",
+        "source_dataset": "analoggym"
+      },
+      {
+        "circuit_id": "analoggym_ldo_ldo_1_s015",
+        "eval_splits": [
+          "test"
+        ],
+        "netlist_sha256": "799da93d03452a105201c674136c27b8b903cff63fd170abb2d8d52bc4ae54f9",
+        "source_dataset": "analoggym"
+      },
+      {
+        "circuit_id": "analoggym_ldo_ldo_1_s016",
+        "eval_splits": [
+          "test"
+        ],
+        "netlist_sha256": "799da93d03452a105201c674136c27b8b903cff63fd170abb2d8d52bc4ae54f9",
+        "source_dataset": "analoggym"
+      },
+      {
+        "circuit_id": "analoggym_ldo_ldo_1_s017",
+        "eval_splits": [
+          "test"
+        ],
+        "netlist_sha256": "799da93d03452a105201c674136c27b8b903cff63fd170abb2d8d52bc4ae54f9",
+        "source_dataset": "analoggym"
+      },
+      {
+        "circuit_id": "analoggym_ldo_ldo_1_s018",
+        "eval_splits": [
+          "test"
+        ],
+        "netlist_sha256": "799da93d03452a105201c674136c27b8b903cff63fd170abb2d8d52bc4ae54f9",
+        "source_dataset": "analoggym"
+      },
+      {
+        "circuit_id": "analoggym_ldo_ldo_1_s019",
+        "eval_splits": [
+          "test"
+        ],
+        "netlist_sha256": "799da93d03452a105201c674136c27b8b903cff63fd170abb2d8d52bc4ae54f9",
+        "source_dataset": "analoggym"
+      },
+      {
+        "circuit_id": "analoggym_ldo_ldo_2_s000",
+        "eval_splits": [
+          "test"
+        ],
+        "netlist_sha256": "799da93d03452a105201c674136c27b8b903cff63fd170abb2d8d52bc4ae54f9",
+        "source_dataset": "analoggym"
+      },
+      {
+        "circuit_id": "analoggym_ldo_ldo_2_s001",
+        "eval_splits": [
+          "test"
+        ],
+        "netlist_sha256": "799da93d03452a105201c674136c27b8b903cff63fd170abb2d8d52bc4ae54f9",
+        "source_dataset": "analoggym"
+      },
+      {
+        "circuit_id": "analoggym_ldo_ldo_2_s002",
+        "eval_splits": [
+          "test"
+        ],
+        "netlist_sha256": "799da93d03452a105201c674136c27b8b903cff63fd170abb2d8d52bc4ae54f9",
+        "source_dataset": "analoggym"
+      },
+      {
+        "circuit_id": "analoggym_ldo_ldo_2_s003",
+        "eval_splits": [
+          "test"
+        ],
+        "netlist_sha256": "799da93d03452a105201c674136c27b8b903cff63fd170abb2d8d52bc4ae54f9",
+        "source_dataset": "analoggym"
+      },
+      {
+        "circuit_id": "analoggym_ldo_ldo_2_s004",
+        "eval_splits": [
+          "test"
+        ],
+        "netlist_sha256": "799da93d03452a105201c674136c27b8b903cff63fd170abb2d8d52bc4ae54f9",
+        "source_dataset": "analoggym"
+      },
+      {
+        "circuit_id": "analoggym_ldo_ldo_2_s005",
+        "eval_splits": [
+          "test"
+        ],
+        "netlist_sha256": "799da93d03452a105201c674136c27b8b903cff63fd170abb2d8d52bc4ae54f9",
+        "source_dataset": "analoggym"
+      },
+      {
+        "circuit_id": "analoggym_ldo_ldo_2_s006",
+        "eval_splits": [
+          "test"
+        ],
+        "netlist_sha256": "799da93d03452a105201c674136c27b8b903cff63fd170abb2d8d52bc4ae54f9",
+        "source_dataset": "analoggym"
+      },
+      {
+        "circuit_id": "analoggym_ldo_ldo_2_s007",
+        "eval_splits": [
+          "test"
+        ],
+        "netlist_sha256": "799da93d03452a105201c674136c27b8b903cff63fd170abb2d8d52bc4ae54f9",
+        "source_dataset": "analoggym"
+      },
+      {
+        "circuit_id": "analoggym_ldo_ldo_2_s008",
+        "eval_splits": [
+          "test"
+        ],
+        "netlist_sha256": "799da93d03452a105201c674136c27b8b903cff63fd170abb2d8d52bc4ae54f9",
+        "source_dataset": "analoggym"
+      },
+      {
+        "circuit_id": "analoggym_ldo_ldo_2_s009",
+        "eval_splits": [
+          "test"
+        ],
+        "netlist_sha256": "799da93d03452a105201c674136c27b8b903cff63fd170abb2d8d52bc4ae54f9",
+        "source_dataset": "analoggym"
+      },
+      {
+        "circuit_id": "analoggym_ldo_ldo_2_s010",
+        "eval_splits": [
+          "test"
+        ],
+        "netlist_sha256": "799da93d03452a105201c674136c27b8b903cff63fd170abb2d8d52bc4ae54f9",
+        "source_dataset": "analoggym"
+      },
+      {
+        "circuit_id": "analoggym_ldo_ldo_2_s011",
+        "eval_splits": [
+          "test"
+        ],
+        "netlist_sha256": "799da93d03452a105201c674136c27b8b903cff63fd170abb2d8d52bc4ae54f9",
+        "source_dataset": "analoggym"
+      },
+      {
+        "circuit_id": "analoggym_ldo_ldo_2_s012",
+        "eval_splits": [
+          "test"
+        ],
+        "netlist_sha256": "799da93d03452a105201c674136c27b8b903cff63fd170abb2d8d52bc4ae54f9",
+        "source_dataset": "analoggym"
+      },
+      {
+        "circuit_id": "analoggym_ldo_ldo_2_s013",
+        "eval_splits": [
+          "test"
+        ],
+        "netlist_sha256": "799da93d03452a105201c674136c27b8b903cff63fd170abb2d8d52bc4ae54f9",
+        "source_dataset": "analoggym"
+      },
+      {
+        "circuit_id": "analoggym_ldo_ldo_2_s014",
+        "eval_splits": [
+          "test"
+        ],
+        "netlist_sha256": "799da93d03452a105201c674136c27b8b903cff63fd170abb2d8d52bc4ae54f9",
+        "source_dataset": "analoggym"
+      },
+      {
+        "circuit_id": "analoggym_ldo_ldo_2_s015",
+        "eval_splits": [
+          "test"
+        ],
+        "netlist_sha256": "799da93d03452a105201c674136c27b8b903cff63fd170abb2d8d52bc4ae54f9",
+        "source_dataset": "analoggym"
+      },
+      {
+        "circuit_id": "analoggym_ldo_ldo_2_s016",
+        "eval_splits": [
+          "test"
+        ],
+        "netlist_sha256": "799da93d03452a105201c674136c27b8b903cff63fd170abb2d8d52bc4ae54f9",
+        "source_dataset": "analoggym"
+      },
+      {
+        "circuit_id": "analoggym_ldo_ldo_2_s017",
+        "eval_splits": [
+          "test"
+        ],
+        "netlist_sha256": "799da93d03452a105201c674136c27b8b903cff63fd170abb2d8d52bc4ae54f9",
+        "source_dataset": "analoggym"
+      },
+      {
+        "circuit_id": "analoggym_ldo_ldo_2_s018",
+        "eval_splits": [
+          "test"
+        ],
+        "netlist_sha256": "799da93d03452a105201c674136c27b8b903cff63fd170abb2d8d52bc4ae54f9",
+        "source_dataset": "analoggym"
+      },
+      {
+        "circuit_id": "analoggym_ldo_ldo_2_s019",
+        "eval_splits": [
+          "test"
+        ],
+        "netlist_sha256": "799da93d03452a105201c674136c27b8b903cff63fd170abb2d8d52bc4ae54f9",
+        "source_dataset": "analoggym"
+      }
+    ]
+  },
+  "sky130_layout": {
+    "decisions": {
+      "alias_only": 7823,
+      "drc_fail": 1,
+      "eda_error": 151,
+      "excluded": 422,
+      "golden_not_independent": 100,
+      "label_invalid": 93,
+      "lvs_fail": 17,
+      "policy_blocked": 21,
+      "verified": 3005
+    },
+    "index_filename": "sky130-evaluation-index.jsonl",
+    "index_sha256": "cd2c813c531f8b65db6335e5ca6bc42af58c2bccfd6684175eb43a3d4cca18c9",
+    "revision": "519c77e726be48ef239ce1a6eae6f0799b83aa0d",
+    "source": "clementchamalet/sky130a-layout-verification-pex",
+    "status": "evaluation_index_only_bundle_licenses_not_reconciled",
+    "unique_evaluation_candidates": 3005
+  },
+  "waveforms": {
+    "counts": {
+      "pending_upstream_file_match": 1464,
+      "quarantined": 8
+    },
+    "index_filename": "waveform-audit-index.jsonl",
+    "index_sha256": "ff534e50532c940fe82972301fc8ed59f6df59f4541bb0fcbaa9113dcb93803f",
+    "reason_counts": {
+      "file_header_requires_review": 2,
+      "invalid_or_missing_listed_file": 3,
+      "license_text_missing": 3
+    },
+    "revision": "41e578163f846962a95ba315a32b19fd886e0309",
+    "source": "beibeifeng/openrtl-waveform-graph"
+  }
+}

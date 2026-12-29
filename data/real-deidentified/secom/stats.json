@@ -1,0 +1,50 @@
+{
+  "conflicting_duplicate_rows_removed": 0,
+  "doi": "https://doi.org/10.24432/C54305",
+  "exact_duplicate_rows_removed": 0,
+  "original_rows": 1567,
+  "sensor_dimensions": 590,
+  "sha256": {
+    "normalized/test.jsonl.gz": "fa151d731daec5ea4028b358d299ce8291c4f9a9d454dc4b7d310268fe0ccab1",
+    "normalized/train.jsonl.gz": "4d292b5598886dd594b42617edd95e4333be101bf17ef91167ccf8d4564c7d11",
+    "normalized/validation.jsonl.gz": "4d69fcf3877ac3126d5a4c854a730a4d9853dc6a91ea48bc2cd0b73a5f48cbfc",
+    "pretrain/train.jsonl.gz": "cfb5cc44e081b975b2bada9735be8ff58a3596573ce935838b06710ee8c4355a",
+    "sft/train.jsonl.gz": "ccf6d271edd119a1eb1e715edc7a32cbc7d2d567cb19a2e25a70f0e4d3b25f18"
+  },
+  "source": "https://archive.ics.uci.edu/dataset/179/secom",
+  "source_archive_sha256": "eea568baf3c2229096d7d294cf0b096b5502bd96d92c0b80a65b84714059be8e",
+  "source_sha256": {
+    "secom.data": "20f0e7ee434f7dcbae0eea9ffff009a2b57f42d6b0dc9a5bd4f00782c0a3374c",
+    "secom.names": "6d91b0b46cdee03064ee3e3112f937c1b3f7fcd9933575794ec07974e6f1ea59",
+    "secom_labels.data": "126884cf453705c9e61a903fe906f0665a3b45ce3639e621edc5c93c89627e03"
+  },
+  "splits": {
+    "test": {
+      "outcomes": {
+        "fail": 9,
+        "pass": 227
+      },
+      "rows": 236
+    },
+    "train": {
+      "outcomes": {
+        "fail": 78,
+        "pass": 1018
+      },
+      "rows": 1096
+    },
+    "validation": {
+      "outcomes": {
+        "fail": 17,
+        "pass": 218
+      },
+      "rows": 235
+    }
+  },
+  "transformations": [
+    "removed timestamps",
+    "preserved missing measurements as null",
+    "chronological 70/15/15 partition without equal timestamp crossing",
+    "labels: -1 to pass and 1 to fail"
+  ]
+}

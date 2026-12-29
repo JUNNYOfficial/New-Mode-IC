@@ -1,0 +1,16 @@
+{
+  "input_sha256": {
+    "testbench/tb_sync_fifo.v": "967b7a5f6c5f976bec185d8df4a913f9f38facd43516603c654d81162bac7ff0",
+    "verilog_fifo/answer.v": "78fa99c2502c9e65c55a20b945ccfee1295bdb68fe00cf266127677efc713e25",
+    "verilog_fifo/prompt.md": "cd567e7f96d9dc060c651b51a3d518116111968f52ed2d02f7596e1d982adc9f"
+  },
+  "license_evidence_sha256": "578ce6fdbe2c5051c377a34722b534c01447315eddeb24cb7544f7cc58d48c71",
+  "license_source": "https://huggingface.co/datasets/chienhsinlin/helioslm-hdl-demo/blob/15fdeb7e15f8c099be00ebc1e6b593aaaa1fb6d3/README.md",
+  "output_sha256": {
+    "pretrain.jsonl": "06d2df3d9126c18bb3af67929818171917f2e6e0c4a77b0db23911519ffcae6b",
+    "sft.jsonl": "ad76eaa5bd21820b9dad15fde10242a09bac6283a2ec69aaffb82d63a1eef840"
+  },
+  "repo": "chienhsinlin/helioslm-hdl-demo",
+  "revision": "15fdeb7e15f8c099be00ebc1e6b593aaaa1fb6d3",
+  "test": "Icarus Verilog, tb_sync_fifo.v, 4000 cycles, 0 errors"
+}

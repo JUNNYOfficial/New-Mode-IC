@@ -1,0 +1,44 @@
+{
+  "conflicting_context_rows_excluded_from_sft": {
+    "pnr_transitions": 1346
+  },
+  "eligible_designs": 75,
+  "first_pass_rows": 57314,
+  "output_sha256": {
+    "pretrain/pnr_transitions.jsonl.gz": "d2f5c1e3b1dd264bb22c813b57c64dbd68f3f7b40ae8a006ae94f5b20b324069",
+    "pretrain/synth_transitions.jsonl.gz": "3753519bea0987a59a6a8d1ace71c25d091b4ba0bffd10c0974b76dd17833a32",
+    "sft/pnr_transitions.jsonl.gz": "6c9c8afd5b8ce6d74c9f77537a7b3c910d3ef669a72613b4554c187cce895c84",
+    "sft/synth_transitions.jsonl.gz": "46042e3478ca8936aab13d97201b5c91d7825050ee89169cb15caaf40d6bc4a5"
+  },
+  "pretrain_rows": 48750,
+  "repository": "FlowStateResearch/flowtraj-fpga",
+  "represented_designs": 75,
+  "revision": "6cb29e3b5e6cd2cdc0699af8bad23f7085069556",
+  "second_pass": true,
+  "seed_only_duplicate_rows_removed": {
+    "pnr_transitions": 5984,
+    "synth_transitions": 2580
+  },
+  "sft_rows": 47404,
+  "source_sha256": {
+    "NOTICE.md": "d23dc3a2ec58fe492d1d0aa4410d4e420ee8c8716d5c3b3f9f4a214cce7250ad",
+    "README.md": "35959cbca86d1d29276a87a4587f5e86f413982f870d09ffb9254fe77d5caea2",
+    "data/manifests/designs.parquet": "098d14787548bcfc65013582c90cc870deddd82bd231a14cc491b625c004f069",
+    "data/pnr_transitions/train-00000.parquet": "bdfa4ae51834bac7de35cc79595ce36b9b7dafe78516b38a09bc364156da8bef",
+    "data/synth_transitions/train-00000.parquet": "38721947624c17ce126d3bd84bda8efba79bd9dcc8c41eda74f299ed209b87a7"
+  },
+  "tables": {
+    "pnr_transitions": {
+      "duplicate": 8207,
+      "excluded_design": 13215,
+      "exported": 33303,
+      "input": 54725
+    },
+    "synth_transitions": {
+      "excluded_design": 9029,
+      "exported": 24011,
+      "input": 33040
+    }
+  },
+  "validation": "input integrity, design/group isolation, exact example deduplication and target conflict filtering"
+}

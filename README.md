@@ -70,3 +70,15 @@ python3 -m src.build --check
 ## 独立评测
 
 [评测目录](data/evaluation/README.md)保留 RTL PPA Reviewed 的 41 条原始评测 RTL，以及 VeriScope 的 568 道公开评测题。文件附上来源、许可和 Icarus 验证回执。此目录不参与预训练及 SFT 数据构建。
+
+## 训练资料、真实测量和清单
+
+- [Hugging Face IC 盘点](inventory/README.md)含数据集 CSV、逐项授权和分区结论以及后续回源记录。
+- [来源分组](data/PROVENANCE.md)单独登记仿真、EDA 工具结果和脱敏后的实测数据。
+- [训练包](data/training)含 Zubax 和 HeliosLM FIFO；[UCI SECOM 实测](data/real-deidentified/secom)独立保留时间切分。
+- FlowTraj 与 SECOM 的大体积生成分片按下方命令从固定版本重建。仓库提供许可和统计文件，重建后逐个验证分片 SHA-256。
+
+```bash
+python -m pip install pyarrow huggingface_hub
+python -m src.restore_training
+```
