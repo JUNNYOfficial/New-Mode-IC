@@ -1,0 +1,49 @@
+name: Publish verified RFSchemBench images
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/publish-rfschembench.yml'
+      - 'data/evaluation/rfschembench/approved-images.json'
+      - 'src/release_rfschembench.py'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish-verified-rfschembench
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main' && github.repository == 'JUNNYOfficial/New-Mode-IC'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Check the reviewed image manifest
+        id: approvals
+        run: python -m src.release_rfschembench check
+      - name: Install publishing dependencies
+        if: steps.approvals.outputs.approved_count != '0'
+        run: python -m pip install huggingface-hub==2.8.0 modelscope-hub==0.7.3 pyarrow==27.0.0
+      - name: Build the verified public release
+        if: steps.approvals.outputs.approved_count != '0'
+        env:
+          HF_HUB_DISABLE_PROGRESS_BARS: '1'
+          HF_HUB_DOWNLOAD_TIMEOUT: '120'
+        run: python -m src.release_rfschembench build "$RUNNER_TEMP/rfschembench-release"
+      - name: Publish to Hugging Face and mirror to ModelScope
+        if: steps.approvals.outputs.approved_count != '0'
+        env:
+          HF_TOKEN: ${{ secrets.RFSCHEMBENCH_HF_TOKEN || secrets.HF_TOKEN || secrets.NEW_MODE_IC }}
+          MODELSCOPE_TOKEN: ${{ secrets.MODELSCOPE_TOKEN }}
+          HF_HUB_DISABLE_PROGRESS_BARS: '1'
+        run: python -m src.release_rfschembench publish "$RUNNER_TEMP/rfschembench-release"
